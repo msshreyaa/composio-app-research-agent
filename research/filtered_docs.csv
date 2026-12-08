@@ -1,0 +1,403 @@
+app_name,homepage,discovered_url,link_text,priority_score
+Ahrefs,https://ahrefs.com,https://docs.ahrefs.com/api,API,2
+Ahrefs,https://ahrefs.com,https://ahrefs.com/seo-mcp,SEO MCP,1
+Ahrefs,https://ahrefs.com,https://ahrefs.com/seo-api,SEO API,1
+Ahrefs,https://www.ahrefs.com,https://www.ahrefs.com/seo-mcp,SEO MCP,1
+Ahrefs,https://www.ahrefs.com,https://www.ahrefs.com/seo-api,SEO API,1
+Aircall,https://aircall.io,https://aircall.io/integrations/zapier/,Zapier,1
+Aircall,https://aircall.io,https://developer.aircall.io/,Build an Integration,1
+Aircall,https://www.aircall.io,https://www.aircall.io/integrations/zapier/,Zapier,1
+Airtable,https://airtable.com,https://airtable.com/developers/web/api/introduction,API Docs Build with the Airtable API,3
+Airtable,https://airtable.com,https://airtable.com/developers/apps,"Custom Extensions Create real-time, interactive extensions",2
+Airtable,https://airtable.com,https://airtable.com/developers/scripting,Scripting Build something custom with scripts,2
+Airtable,https://airtable.com,https://airtable.com/developers,Developer docs,2
+Airtable,https://www.airtable.com,https://www.airtable.com/developers,Common documentation path,2
+Amazon Selling Partner,https://developer-docs.amazon.com,https://developer-docs.amazon.com/sp-api,Learn more,3
+Amazon Selling Partner,https://developer-docs.amazon.com,https://developer-docs.amazon.com/sp-api/docs/policies-and-agreements,Policies and Agreements,3
+Amazon Selling Partner,https://developer-docs.amazon.com,https://developer-docs.amazon.com/developers,Common documentation path,3
+Amazon Selling Partner,https://developer-docs.amazon.com,https://developer-docs.amazon.com/api,Common documentation path,3
+Amazon Selling Partner,https://developer-docs.amazon.com,https://developer-docs.amazon.com/docs/api,Common documentation path,3
+Apify,https://docs.apify.com,https://docs.apify.com/mcp,MCP Discover and use Actors with AI agents and LLMs via Apify MCP server.,3
+Apify,https://docs.apify.com,https://apify.com/partners/actor-developers,Get started,3
+Apify,https://docs.apify.com,https://docs.apify.com,,2
+Apify,https://docs.apify.com,https://docs.apify.com/get-started,Get started,2
+Apify,https://docs.apify.com,https://docs.apify.com/actors,Actors,2
+Asana,https://developers.asana.com,https://developers.asana.com/docs,Guides,3
+Asana,https://developers.asana.com,https://developers.asana.com/docs/overview,Docs,3
+Asana,https://developers.asana.com,https://forum.asana.com/c/developersapi/24,Forum,3
+Asana,https://developers.asana.com,https://developers.asana.com/docs/quick-start,View quick start guide,3
+Asana,https://developers.asana.com,https://developers.asana.com/docs/export-project-statuses-to-csv,View tutorial,3
+Attio,https://attio.com,https://attio.com/platform/developers,Developer Platform Extend and integrate with Attio,2
+Attio,https://www.attio.com,https://www.attio.com/platform/developers,Developer Platform Extend and integrate with Attio,2
+Attio,https://attio.com,https://attio.com/developers,Common documentation path,2
+Attio,https://www.attio.com,https://www.attio.com/developers,Common documentation path,2
+Attio,https://attio.com,https://attio.com/platform/mcp,MCP Connect everywhere you work,1
+BigCommerce,https://developer.bigcommerce.com,https://developer.bigcommerce.com/developer/docs/overview/quick-start#generate-api-credentials,2,3
+BigCommerce,https://developer.bigcommerce.com,https://developer.bigcommerce.com/developer/docs/overview/quick-start#make-your-first-api-call,3,3
+BigCommerce,https://developer.bigcommerce.com,https://developer.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts#api-accounts,Guide to API Accounts,3
+BigCommerce,https://developer.bigcommerce.com,https://developer.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts#creating-store-level-api-credentials,API credentials,3
+BigCommerce,https://developer.bigcommerce.com,https://developer.bigcommerce.com/developer/docs/storefront/guides/graphql-storefront-api,GraphQL Storefront Query storefront data with GraphQL.,3
+Brex,https://developer.brex.com,https://developer.brex.com/docs/mcp,Brex MCP,3
+Brex,https://developer.brex.com,https://developer.brex.com/docs/postman,No-Code Options,2
+Brex,https://developer.brex.com,https://developer.brex.com/docs/support,Support,2
+Brex,https://developer.brex.com,https://developer.brex.com/openapi/accounting_api,Accounting,2
+Brex,https://developer.brex.com,https://developer.brex.com/openapi/budgets_api,Budgets & Limits,2
+Bright Data,https://brightdata.com,https://brightdata.com/products/serp-api,SERP API Get multi-engine search results on-demand,1
+Bright Data,https://brightdata.com,https://brightdata.com/products/serp-api/google-search,Google,1
+Bright Data,https://brightdata.com,https://brightdata.com/products/serp-api/bing-search,Bing,1
+Bright Data,https://brightdata.com,https://brightdata.com/products/serp-api/duckduckgo-search,Duckduckgo,1
+Bright Data,https://brightdata.com,https://brightdata.com/products/serp-api/yandex-search,Yandex,1
+Clay,https://clay.com,https://clay.com/mcp,MCP for reps Track job changes promotions or other signals,1
+Clay,https://www.clay.com,https://www.clay.com/mcp,MCP for reps Track job changes promotions or other signals,1
+Clay,https://clay.com,https://clay.com/docs,Common documentation path,1
+Clay,https://www.clay.com,https://www.clay.com/docs,Common documentation path,1
+ClickUp,https://clickup.com,https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server,ClickUp MCP,3
+ClickUp,https://clickup.com,https://clickup.com/features/docs,Docs,1
+ClickUp,https://clickup.com,https://developer.clickup.com/,Developer API,1
+ClickUp,https://www.clickup.com,https://www.clickup.com/features/docs,Docs,1
+ClickUp,https://clickup.com,https://clickup.com/docs,Common documentation path,1
+Close,https://close.com,https://developer.close.com/mcp,Explore MCP,2
+Close,https://close.com,https://close.com/mcp,ChatGPT + Claude Use Close via MCP or API,1
+Close,https://close.com,https://close.com/integrations/zapier,,1
+Close,https://close.com,https://developer.close.com/,Developers,1
+Close,https://www.close.com,https://www.close.com/mcp,ChatGPT + Claude Use Close via MCP or API,1
+Cloudflare,https://developers.cloudflare.com,https://developers.cloudflare.com/api/,API,3
+Cloudflare,https://developers.cloudflare.com,https://developers.cloudflare.com/fundamentals/api/reference/sdks/,SDKs,3
+Cloudflare,https://developers.cloudflare.com,https://developers.cloudflare.com/api-shield/,API Shield,3
+Cloudflare,https://developers.cloudflare.com,https://developers.cloudflare.com/docs,Common documentation path,3
+Cloudflare,https://developers.cloudflare.com,https://developers.cloudflare.com/,Docs,2
+Coda,https://coda.io,https://coda.io/developers/apis/v1,API,3
+Coda,https://coda.io,https://coda.io/developers,API,2
+Coda,https://www.coda.io,https://www.coda.io/developers,Common documentation path,2
+Coda,https://coda.io,https://blog.superhuman.com/introducing-superhuman-docs/?utm_source=sanity&utm_medium=web-module&utm_campaign=docs-rebrand-2026&utm_bu=docs,Coda is now Superhuman Docs: The best place for teams and AI to work together. → Learn More,1
+Coda,https://coda.io,https://coda.io/product/docs-and-team-hubs,Docs & team hubs,1
+Copper,https://copper.com,https://developer.copper.com/,Developer API Build apps that connect with Copper,1
+Datadog,https://docs.datadoghq.com,https://docs.datadoghq.com/internal_developer_portal/use_cases/api_management,API Management,3
+Datadog,https://docs.datadoghq.com,https://docs.datadoghq.com/developers,Common documentation path,3
+Datadog,https://docs.datadoghq.com,https://docs.datadoghq.com/api/,API,2
+Datadog,https://docs.datadoghq.com,https://docs.datadoghq.com/getting_started/api/,API,2
+Datadog,https://docs.datadoghq.com,https://docs.datadoghq.com/getting_started/internal_developer_portal/,Internal Developer Portal,2
+DealCloud,https://api.docs.dealcloud.com,https://api.docs.dealcloud.com/mcp,MCP,3
+DealCloud,https://api.docs.dealcloud.com,https://api.docs.dealcloud.com/mcp/getting-started,Getting Started,3
+DealCloud,https://api.docs.dealcloud.com,https://api.docs.dealcloud.com/mcp/connections,AI Clients,3
+DealCloud,https://api.docs.dealcloud.com,https://api.docs.dealcloud.com/mcp/authentication,Authentication,3
+DealCloud,https://api.docs.dealcloud.com,https://api.docs.dealcloud.com/mcp/tools,Available Tools,3
+Devin,https://docs.devin.ai,https://docs.devin.ai/api-reference/overview,API,2
+Devin,https://docs.devin.ai,https://docs.devin.ai/work-with-devin/mcp,MCP (Model Context Protocol) Marketplace,2
+Devin,https://docs.devin.ai,https://docs.devin.ai/work-with-devin/deepwiki-mcp,DeepWiki MCP,2
+Devin,https://docs.devin.ai,https://docs.devin.ai/work-with-devin/devin-mcp,Devin MCP,2
+Devin,https://docs.devin.ai,https://docs.devin.ai/product-guides/plugin-mcp-setups,Plugin MCP servers,2
+Discord,https://discord.com,https://discord.com/developers/docs/intro,Documentation 9 of 10,3
+Discord,https://discord.com,https://discord.com/developers/docs,Common documentation path,3
+Discord,https://www.discord.com,https://www.discord.com/developers/docs,Common documentation path,3
+Discord,https://discord.com,https://discord.com/developers,,2
+Discord,https://discord.com,https://discord.com/developers/social-sdk,Integration 2 of 10,2
+Ecwid,https://api-docs.ecwid.com,https://api-docs.ecwid.com/developers,Common documentation path,4
+Ecwid,https://api-docs.ecwid.com,https://api-docs.ecwid.com/developers/docs,Common documentation path,4
+Ecwid,https://api-docs.ecwid.com,https://api-docs.ecwid.com/developer,Common documentation path,3
+Ecwid,https://api-docs.ecwid.com,https://docs.ecwid.com/build-apps/contact-ecwid-api-support-team,Contact API support,2
+Ecwid,https://api-docs.ecwid.com,https://api-docs.ecwid.com/api-reference,REST API Reference,2
+Fanbasis,https://www.fanbasis.com,https://www.fanbasis.com/developers/docs,Common documentation path,3
+Fanbasis,https://www.fanbasis.com,https://www.fanbasis.com/developers,Common documentation path,2
+Fanbasis,https://www.fanbasis.com,https://www.fanbasis.com/docs/api,Common documentation path,2
+Fanbasis,https://www.fanbasis.com,https://www.fanbasis.com/docs,Common documentation path,1
+Fanbasis,https://www.fanbasis.com,https://www.fanbasis.com/developer,Common documentation path,1
+Fathom,https://fathom.video,https://developers.fathom.ai/,For developers,2
+Fathom,https://fathom.video,https://fathom.video/features/api,Build with the Fathom API New Programmatic access to your meeting data for custom workflows and integrations.,1
+Fathom,https://fathom.video,https://fathom.video/features/mcp-server,What you can do with MCP The use cases and capabilities MCP unlocks for your workflow.,1
+Fathom,https://fathom.video,https://fathom.video/integrations/zapier,Zapier,1
+Fathom,https://www.fathom.video,https://www.fathom.video/features/api,Build with the Fathom API New Programmatic access to your meeting data for custom workflows and integrations.,1
+Firecrawl,https://firecrawl.dev,https://docs.firecrawl.dev/api-reference/introduction,API Reference,2
+Firecrawl,https://firecrawl.dev,https://docs.firecrawl.dev,Docs,1
+Firecrawl,https://firecrawl.dev,https://firecrawl.dev/blog/how-zapier-uses-firecrawl-to-power-chatbots,Read story,1
+Firecrawl,https://firecrawl.dev,https://docs.firecrawl.dev/ai-onboarding,View the docs,1
+Firecrawl,https://firecrawl.dev,https://firecrawl.dev/developer-index,Developer Index,1
+Freshdesk,https://freshdesk.com,https://www.freshworks.com/freshdesk/omni/mcp/,Explore Freshdesk MCP,1
+Freshdesk,https://freshdesk.com,https://play.google.com/store/apps/developer?id=Freshworks+Inc,,1
+Freshdesk,https://freshdesk.com,https://apps.apple.com/us/developer/freshworks-technologies-private-limited/id849713309,,1
+Freshdesk,https://freshdesk.com,https://freshdesk.com/docs,Common documentation path,1
+Front,https://front.com,https://front.com/product/integrations-api,Integrations & API,1
+Front,https://front.com,https://dev.frontapp.com/docs/welcome,Developer Portal,1
+Front,https://www.front.com,https://www.front.com/product/integrations-api,Integrations & API,1
+Front,https://front.com,https://front.com/api,Common documentation path,1
+Front,https://www.front.com,https://www.front.com/api,Common documentation path,1
+GitHub,https://docs.github.com,https://docs.github.com/developers,Common documentation path,3
+GitHub,https://docs.github.com,https://docs.github.com/en,GitHub Docs,1
+GitHub,https://docs.github.com,https://docs.github.com/en/rest,REST API,1
+GitHub,https://docs.github.com,https://docs.github.com/en/graphql,GraphQL API,1
+GitHub,https://docs.github.com,https://docs.github.com/en/contributing,Contribute to GitHub Docs,1
+Gladly,https://gladly.com,https://gladly.com/developers,Common documentation path,2
+Gladly,https://www.gladly.com,https://www.gladly.com/developers,Common documentation path,2
+Gladly,https://gladly.com,https://help.gladly.com/implementation/docs/implementation-packages,Implementation guides,1
+Gladly,https://gladly.com,https://developer.gladly.com/,API reference,1
+Gladly,https://gladly.com,https://gladly.com/docs,Common documentation path,1
+GoHighLevel,https://highlevel.stoplight.io,https://highlevel.stoplight.io/docs/api,Common documentation path,2
+Google Ads,https://developers.google.com,https://developers.google.com/docs/api,Common documentation path,4
+Google Ads,https://developers.google.com,https://developers.google.com/docs,Common documentation path,3
+Google Ads,https://developers.google.com,https://developers.google.com/community,Community,2
+Google Ads,https://developers.google.com,https://developers.google.com/solutions/catalog,Learn,2
+Google Ads,https://developers.google.com,https://developers.googleblog.com/,Blog,2
+Gorgias,https://gorgias.com,https://developers.gorgias.com/,,2
+Gorgias,https://gorgias.com,https://docs.gorgias.com/en-US,Developer Docs,1
+Gorgias,https://gorgias.com,https://docs.gorgias.com/,,1
+Gumroad,https://gumroad.com,https://gumroad.com/developers,Common documentation path,2
+Gumroad,https://www.gumroad.com,https://www.gumroad.com/developers,Common documentation path,2
+Gumroad,https://gumroad.com,https://gumroad.com/mcp,Gumroad MCP,1
+Gumroad,https://www.gumroad.com,https://www.gumroad.com/mcp,Gumroad MCP,1
+Gumroad,https://gumroad.com,https://gumroad.com/docs,Common documentation path,1
+Harvest,https://help.getharvest.com,https://help.getharvest.com/api-v2,Harvest API documentation,1
+Harvest,https://help.getharvest.com,https://help.getharvest.com/api,Common documentation path,1
+Help Scout,https://helpscout.com,https://docs.helpscout.com/,Help Center Searchable product tutorials,1
+Help Scout,https://helpscout.com,https://developer.helpscout.com/,Developers,1
+Help Scout,https://helpscout.com,https://helpscout.com/docs,Common documentation path,1
+Help Scout,https://www.helpscout.com,https://www.helpscout.com/docs,Common documentation path,1
+Higgsfield,https://higgsfield.ai,https://higgsfield.ai/mcp,MCP,1
+Higgsfield,https://higgsfield.ai,https://higgsfield.ai/mcp?tab=claude,Higgsfield MCP for Claude Generate images and videos in Claude,1
+Higgsfield,https://higgsfield.ai,https://higgsfield.ai/mcp?tab=claude#workflows,Explore use cases,1
+Higgsfield,https://higgsfield.ai,https://higgsfield.ai/higgsfield-api,API,1
+Higgsfield,https://www.higgsfield.ai,https://www.higgsfield.ai/mcp,MCP,1
+HubSpot,https://hubspot.com,https://developers.hubspot.com,Developer Tools,2
+Intercom,https://intercom.com,https://developers.intercom.com/,Developer hub,2
+Intercom,https://intercom.com,https://intercom.com/developers,Common documentation path,2
+Intercom,https://www.intercom.com,https://www.intercom.com/developers,Common documentation path,2
+Intercom,https://intercom.com,https://intercom.com/docs,Common documentation path,1
+Intercom,https://intercom.com,https://intercom.com/api,Common documentation path,1
+iPayX,https://ipayx.ai,https://ipayx.ai/developers/docs,Common documentation path,3
+iPayX,https://www.ipayx.ai,https://www.ipayx.ai/developers/docs,Common documentation path,3
+iPayX,https://ipayx.ai,https://ipayx.ai/developers,Common documentation path,2
+iPayX,https://ipayx.ai,https://ipayx.ai/docs/api,Common documentation path,2
+iPayX,https://www.ipayx.ai,https://www.ipayx.ai/developers,Common documentation path,2
+Jira,https://developer.atlassian.com,https://developer.atlassian.com/docs/api,Common documentation path,3
+Jira,https://developer.atlassian.com,https://developer.atlassian.com/docs,Common documentation path,2
+Jira,https://developer.atlassian.com,https://developer.atlassian.com/,Developer,1
+Jira,https://developer.atlassian.com,https://developer.atlassian.com/support,Get Support,1
+Jira,https://developer.atlassian.com,https://status.developer.atlassian.com,System status,1
+Klaviyo,https://developers.klaviyo.com,https://developers.klaviyo.com/en/docs/klaviyo_mcp_server,Klaviyo MCP server Get AI assistance with your Klaviyo data using Klaviyo's MCP server.,4
+Klaviyo,https://developers.klaviyo.com,https://developers.klaviyo.com/en/docs/connect_to_the_klaviyo_mcp_server,Set up the MCP server in another client,4
+Klaviyo,https://developers.klaviyo.com,https://developers.klaviyo.com/en/docs,Guides,3
+Klaviyo,https://developers.klaviyo.com,https://developers.klaviyo.com/en/docs/changelog_,Changelog,3
+Klaviyo,https://developers.klaviyo.com,https://developers.klaviyo.com/en/docs/agent_setup,Deploy an agent,3
+Lark,https://open.larksuite.com,https://open.larksuite.com/developers,Common documentation path,2
+Lark,https://open.larksuite.com,https://open.larksuite.com/docs/api,Common documentation path,2
+Lark,https://open.larksuite.com,https://open.larksuite.com/docs,Common documentation path,1
+Lark,https://open.larksuite.com,https://open.larksuite.com/developer,Common documentation path,1
+Lark,https://open.larksuite.com,https://open.larksuite.com/api,Common documentation path,1
+Linear,https://developers.linear.app,https://developers.linear.app/docs/api,Common documentation path,4
+Linear,https://developers.linear.app,https://developers.linear.app/docs,Docs,3
+Linear,https://developers.linear.app,https://developers.linear.app/api,Common documentation path,3
+Linear,https://developers.linear.app,https://developers.linear.app/developers/docs,Common documentation path,3
+Linear,https://developers.linear.app,https://developers.linear.app/developers,Developers,2
+LinkedIn Ads,https://learn.microsoft.com,https://learn.microsoft.com/docs,Browse all product documentation,1
+LinkedIn Ads,https://learn.microsoft.com,https://learn.microsoft.com/training/support/mcp,Start building,1
+LinkedIn Ads,https://www.learn.microsoft.com,https://www.learn.microsoft.com/docs,Browse all product documentation,1
+LinkedIn Ads,https://www.learn.microsoft.com,https://www.learn.microsoft.com/training/support/mcp,Start building,1
+LinkedIn Ads,https://learn.microsoft.com,https://learn.microsoft.com/developer,Common documentation path,1
+LiveAgent,https://liveagent.com,https://support.liveagent.com/840770-Complete-API-reference,API reference â For developers,1
+Magento,https://developer.adobe.com,https://developer.adobe.com/analytics-apis/docs/2.0/,Adobe Analytics API,3
+Magento,https://developer.adobe.com,https://developer.adobe.com/apis,Explore our APIs,2
+Magento,https://developer.adobe.com,https://developer.adobe.com/firefly-services/docs/guides/,Adobe Firefly Services,2
+Magento,https://developer.adobe.com,https://developer.adobe.com/experience-platform-apis/,Adobe Experience Platform,2
+Magento,https://developer.adobe.com,https://blog.developer.adobe.com/en/publish/2026/06/new-community-resource-hub-for-adobe-express-and-creative-cloud-developers,https://blog.developer.adobe.com/en/publish/2026/06/new-community-resource-hub-for-adobe-express-and-creative-cloud-developers,2
+Mailchimp,https://mailchimp.com,https://mailchimp.com/developer/marketing/docs/fundamentals/,Getting started,2
+Mailchimp,https://mailchimp.com,https://mailchimp.com/developer/marketing/api/,API docs,2
+Mailchimp,https://mailchimp.com,https://mailchimp.com/integrations/zapier/,Zapier,1
+Mailchimp,https://mailchimp.com,https://mailchimp.com/integrations/?categories=Developer+Tools,Developer tools,1
+Mailchimp,https://mailchimp.com,https://mailchimp.com/developer/marketing/guides/quick-start/,Developer guides,1
+Mermaid CLI,https://github.com,https://github.com/developers,Common documentation path,2
+Mermaid CLI,https://www.github.com,https://www.github.com/developers,Common documentation path,2
+Mermaid CLI,https://github.com,https://docs.github.com/en,Documentation,1
+Mermaid CLI,https://github.com,https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-copilot-overview,Customize Copilot,1
+Mermaid CLI,https://github.com,https://github.com/routup/docs-theme/pull/8,"pull request from dependabot[bot] routup/docs-theme · Dec 7, 2026",1
+Meta Ads,https://developers.facebook.com,https://developers.facebook.com/docs/,Browse documentation,3
+Meta Ads,https://developers.facebook.com,https://developers.facebook.com/social-technologies/threads-api/,Threads,3
+Meta Ads,https://developers.facebook.com,https://developers.facebook.com/blog/post/2026/09/15/whatsapp-business-messaging-mcp-ai-agent/,"SEPTEMBER 15, 2026 Announcing WhatsApp Business Tools MCP: Set up and manage WhatsApp business from your AI agent Your AI agent can now set up WhatsApp business messaging Getting a WhatsApp Business integration running means moving between the Developer Console, Business Manager, the API reference, and your editor, then pasting an access token somewhere it shouldn't live. It's a lot of setup before you write any real code.WhatsApp Business Tools MCP changes... Developer Tools, WhatsApp",3
+Meta Ads,https://developers.facebook.com,https://developers.facebook.com/tools/,Developer tools,2
+Meta Ads,https://developers.facebook.com,https://developers.facebook.com/success-stories/Universal-Studios/,Universal Pictures Engaging fans through interactive multimedia messaging campaigns. Learn more,2
+MongoDB Atlas,https://mongodb.com,https://mongodb.com/docs/api,Common documentation path,2
+MongoDB Atlas,https://www.mongodb.com,https://www.mongodb.com/docs/api,Common documentation path,2
+MongoDB Atlas,https://mongodb.com,https://www.mongodb.com/docs/,Documentation Learn how to build with MongoDB and get started today,1
+MongoDB Atlas,https://mongodb.com,https://www.mongodb.com/docs/atlas/architecture/current/solutions-library/,Solutions Library Organized and tailored solutions to kick-start projects arrow-right,1
+MongoDB Atlas,https://mongodb.com,https://www.mongodb.com/docs/atlas/atlas-vector-search/vector-search-overview/,Documentation,1
+MrScraper,https://docs.mrscraper.com,https://docs.mrscraper.com/docs/getting-started/scraper-api,Scraper API,2
+MrScraper,https://docs.mrscraper.com,https://docs.mrscraper.com/docs/getting-started/api-token,Token Plan,2
+MrScraper,https://docs.mrscraper.com,https://docs.mrscraper.com/docs/getting-started/mcp-server,MCP Server,2
+MrScraper,https://docs.mrscraper.com,https://docs.mrscraper.com/docs/features/activating-api,Workflow API Access,2
+MrScraper,https://docs.mrscraper.com,https://docs.mrscraper.com/docs/integrations/zapier,Zapier,2
+Neo4j,https://neo4j.com,https://neo4j.com/developer/genai-ecosystem/model-context-protocol-mcp/,Model Context Protocol (MCP),2
+Neo4j,https://www.neo4j.com,https://www.neo4j.com/developer/genai-ecosystem/model-context-protocol-mcp/,Model Context Protocol (MCP),2
+Neo4j,https://neo4j.com,https://neo4j.com/developer/,"Dev Center Best practices, guides, tutorials, and downloads",1
+Neo4j,https://neo4j.com,https://neo4j.com/blog/developer/,Developer blog,1
+Neo4j,https://neo4j.com,https://neo4j.com/docs/,Documentation,1
+Netlify,https://docs.netlify.com,https://developers.netlify.com/sdk,Netlify SDK for extensions,2
+Netlify,https://docs.netlify.com,https://docs.netlify.com/build/frameworks/frameworks-api,Framework adapter API,2
+Netlify,https://docs.netlify.com,https://docs.netlify.com/build/data-and-storage/netlify-database/api,Database API,2
+Netlify,https://docs.netlify.com,https://docs.netlify.com/build/server/api,Server API,2
+Netlify,https://docs.netlify.com,https://docs.netlify.com/build/caching/cache-api,Cache API,2
+NotebookLM,https://cloud.google.com,https://cloud.google.com/blog/topics/developers-practitioners/how-to-fix-your-teams-api-keys,Guide Ultimate checklist for fixing your teams's API keys,3
+NotebookLM,https://cloud.google.com,https://cloud.google.com/blog/topics/developers-practitioners/data-agent-kit-is-now-ga-bring-google-data-cloud-to-any-coding-agent,Product announcement Data Agent Kit: Bring Google Data Cloud to any coding agent,2
+NotebookLM,https://cloud.google.com,https://cloud.google.com/blog/topics/developers-practitioners/introducing-the-google-cloud-developer-plugin-for-ai-coding-agents,Developer tools Introducing the developer plugin for AI coding agents,2
+NotebookLM,https://cloud.google.com,https://developers.google.com/program/gear/?utm_source=web&utm_medium=cgc&utm_campaign=FY26-Q2-GLOBAL-GOO38926-onlineevent-er-gear-135947-web-AgentPlatform-cgchomepage&utm_content=Next26&utm_term=-,AI Builders Join Gemini Enterprise Agent Ready (GEAR) and get 35 monthly credits to learn how to build enterprise-grade agents,2
+NotebookLM,https://cloud.google.com,https://cloud.google.com/api-gateway/docs,"API Gateway Develop, deploy, secure, and manage APIs with a fully managed gateway.",2
+Notion,https://developers.notion.com,https://developers.notion.com/guides/notion-api/quick-start,Guides,3
+Notion,https://developers.notion.com,https://developers.notion.com/guides/mcp/overview,Overview,3
+Notion,https://developers.notion.com,https://developers.notion.com/guides/mcp/notion-skills,Skills via MCP,3
+Notion,https://developers.notion.com,https://developers.notion.com/guides/mcp/enterprise-managed-authorization,Enterprise-managed authorization,3
+Notion,https://developers.notion.com,https://developers.notion.com/guides/mcp/mcp-security-best-practices,Security best practices,3
+Pinterest,https://developers.pinterest.com,https://developers.pinterest.com/docs/api,Common documentation path,4
+Pinterest,https://developers.pinterest.com,https://developers.pinterest.com/about-pinterest-mcp/,Learn More,3
+Pinterest,https://developers.pinterest.com,https://community.pinterest.biz/t5/developer-corner/gh-p/developers-api,"Check it out , Opens a new tab",3
+Pinterest,https://developers.pinterest.com,https://developers.pinterest.com/docs,Common documentation path,3
+Pinterest,https://developers.pinterest.com,https://developers.pinterest.com/api,Common documentation path,3
+Pipedrive,https://pipedrive.com,https://developers.pipedrive.com,Developers,2
+Pipedrive,https://pipedrive.com,https://www.pipedrive.com/en/features/mcp-server,Pipedrive MCP,1
+Pipedrive,https://pipedrive.com,https://pipedrive.com/api,Common documentation path,1
+Pipedrive,https://www.pipedrive.com,https://www.pipedrive.com/api,Common documentation path,1
+Plaid,https://plaid.com,https://plaid.com/docs/api/libraries/,Libraries,2
+Plaid,https://www.plaid.com,https://www.plaid.com/docs/api/libraries/,Libraries,2
+Plaid,https://plaid.com,https://plaid.com/docs/api,Common documentation path,2
+Plaid,https://www.plaid.com,https://www.plaid.com/docs/api,Common documentation path,2
+Plaid,https://plaid.com,https://plaid.com/docs,Read the docs,1
+Plain,https://plain.com,https://www.plain.com/docs/product/platform/insights#insights,SEE ANALYTICS,1
+Plain,https://plain.com,https://www.plain.com/docs/product/agents/bring-your-own-agent,SEE CONNECTED AGENTS,1
+Plain,https://plain.com,https://www.plain.com/docs/product/security,READ SECURITY DOCS,1
+Plain,https://plain.com,https://www.plain.com/docs/product/integrations/crm,CRMs,1
+Plain,https://plain.com,https://www.plain.com/docs/product/channels/chat,Live Chat,1
+Podio,https://podio.com,https://podio.com/developers/docs,Common documentation path,3
+Podio,https://www.podio.com,https://www.podio.com/developers/docs,Common documentation path,3
+Podio,https://podio.com,https://podio.com/developers,Common documentation path,2
+Podio,https://podio.com,https://podio.com/docs/api,Common documentation path,2
+Podio,https://www.podio.com,https://www.podio.com/developers,Common documentation path,2
+Pumble,https://pumble.com,https://pumble.com/mcp,Learn more,1
+Pumble,https://pumble.com,https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/,API,1
+Pylon,https://usepylon.com,https://docs.usepylon.com/pylon-docs/developer/api/api-reference,API & Developers,3
+Pylon,https://usepylon.com,https://docs.usepylon.com/pylon-docs/,Documentation,1
+Pylon,https://usepylon.com,https://usepylon.com/integrations/mcp,MCP MODEL CONTEXT PROTOCOL,1
+Pylon,https://www.usepylon.com,https://www.usepylon.com/integrations/mcp,MCP MODEL CONTEXT PROTOCOL,1
+Ramp,https://docs.ramp.com,https://docs.ramp.com/developers,Common documentation path,3
+Ramp,https://docs.ramp.com,https://docs.ramp.com/developers/docs,Common documentation path,3
+Ramp,https://docs.ramp.com,https://docs.ramp.com/developer,Common documentation path,2
+Ramp,https://docs.ramp.com,https://docs.ramp.com/api,Common documentation path,2
+Ramp,https://docs.ramp.com,https://docs.ramp.com/docs,Common documentation path,1
+Reducto,https://reducto.ai,https://reducto.ai/developers,Developers,2
+Reducto,https://www.reducto.ai,https://www.reducto.ai/developers,Developers,2
+Reducto,https://reducto.ai,https://reducto.ai/docs/api,Common documentation path,2
+Reducto,https://www.reducto.ai,https://www.reducto.ai/docs/api,Common documentation path,2
+Reducto,https://reducto.ai,https://docs.reducto.ai/security/policies,here,1
+Salesforce,https://salesforce.com,https://developer.salesforce.com/docs,,2
+Salesforce,https://salesforce.com,https://developer.salesforce.com/blogs,,1
+Salesforce,https://salesforce.com,https://salesforce.com/docs,Common documentation path,1
+Salesforce,https://www.salesforce.com,https://www.salesforce.com/docs,Common documentation path,1
+SE Ranking,https://seranking.com,https://seranking.com/api-pricing.html,API Plans,1
+SE Ranking,https://seranking.com,https://seranking.com/api.html,API,1
+SE Ranking,https://seranking.com,https://seranking.com/keyword-research-api.html,Keyword Research API,1
+SE Ranking,https://seranking.com,https://seranking.com/backlinks-api.html,Backlinks API,1
+SE Ranking,https://seranking.com,https://seranking.com/domain-analysis-api.html,Domain Analysis API,1
+SendGrid,https://sendgrid.com,https://www.twilio.com/docs/sendgrid/for-developers/sending-email/getting-started-smtp,SMTP Email API,3
+SendGrid,https://sendgrid.com,https://sendgrid.com/developers/docs,Common documentation path,3
+SendGrid,https://www.sendgrid.com,https://www.sendgrid.com/developers/docs,Common documentation path,3
+SendGrid,https://sendgrid.com,https://www.twilio.com/en-us/developers,Developers An icon of a right chevron,2
+SendGrid,https://sendgrid.com,https://sendgrid.com/en-us/developers,Developer Hub An icon of a right chevron,2
+Sentry,https://docs.sentry.io,https://docs.sentry.io/api/,API,2
+Sentry,https://docs.sentry.io,https://docs.sentry.io/,Docs,1
+Sentry,https://docs.sentry.io,https://docs.sentry.io/concepts/otlp/direct/claude-platform/,Anthropic Trace Claude agents and the Messages API. No code needed.,1
+Sherlock,https://github.com,https://github.com/developers,Common documentation path,2
+Sherlock,https://www.github.com,https://www.github.com/developers,Common documentation path,2
+Sherlock,https://github.com,https://docs.github.com/en,Documentation,1
+Sherlock,https://github.com,https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-copilot-overview,Customize Copilot,1
+Sherlock,https://github.com,https://github.com/salmasalma1/mediapipe-sign-digits,"repo starred by YassSovalane-Pico salmasalma1/mediapipe-sign-digits · Dec 7, 2026",1
+Shopify,https://shopify.dev,https://shopify.dev/docs/api/ai-toolkit,Shopify AI Toolkit,2
+Shopify,https://shopify.dev,https://shopify.dev/docs/api/shopify-cli/app,apps,2
+Shopify,https://shopify.dev,https://shopify.dev/docs/api/shopify-cli/theme,themes,2
+Shopify,https://shopify.dev,https://shopify.dev/docs/api/shopify-cli/hydrogen,headless storefronts,2
+Shopify,https://www.shopify.dev,https://www.shopify.dev/docs/api/ai-toolkit,Shopify AI Toolkit,2
+Slack,https://slack.com,https://slack.com/developers,Common documentation path,2
+Slack,https://www.slack.com,https://www.slack.com/developers,Common documentation path,2
+Slack,https://slack.com,https://api.slack.com,Developers,1
+Slack,https://slack.com,https://slack.com/intl/en-in/whats-new#093026_slack_mcp,Link may open in new tab Feature enhancement Slack MCP server: File upload & list user channels The Slack MCP server just added two new tools: file upload and channel look-up.,1
+Slack,https://slack.com,https://api.slack.com/?_gl=1*618lju*_gcl_au*MTg5ODY1ODY3LjE3MDE3MTQ3MTc.,Developers,1
+Smartsheet,https://smartsheet.com,https://developers.smartsheet.com/,Developers & API,2
+Smartsheet,https://smartsheet.com,https://smartsheet.com/developers,Common documentation path,2
+Smartsheet,https://www.smartsheet.com,https://www.smartsheet.com/developers,Common documentation path,2
+Smartsheet,https://smartsheet.com,https://smartsheet.com/content-center/best-practices/tips-tricks/api-getting-started,5 steps for getting started with the Smartsheet API,1
+Smartsheet,https://www.smartsheet.com,https://www.smartsheet.com/content-center/best-practices/tips-tricks/api-getting-started,5 steps for getting started with the Smartsheet API,1
+Snowflake,https://docs.snowflake.com,https://docs.snowflake.com/en/developer,Developer,2
+Snowflake,https://docs.snowflake.com,https://docs.snowflake.com/en/developer-guide/native-apps/native-apps-about,Snowflake Native App Framework,2
+Snowflake,https://docs.snowflake.com,https://docs.snowflake.com/en/developer-guide/snowpark/index,Snowpark API,2
+Snowflake,https://docs.snowflake.com,https://docs.snowflake.com/en/developer-guide/snowflake-cli/index,Snowflake CLI,2
+Snowflake,https://docs.snowflake.com,https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp,Snowflake-managed MCP server,2
+Squarespace,https://developers.squarespace.com,https://developers.squarespace.com/commerce-apis,Commerce APIs,3
+Squarespace,https://developers.squarespace.com,https://developers.squarespace.com/mcp/overview,MCP,3
+Squarespace,https://developers.squarespace.com,https://developers.squarespace.com/commerce-apis/overview,Read the docs,3
+Squarespace,https://developers.squarespace.com,https://developers.squarespace.com/reseller,Reseller APIs,2
+Squarespace,https://developers.squarespace.com,https://developers.squarespace.com/reseller/products-and-pricing,"Reseller APIs Provision, configure and bill for Squarespace sites and domains on behalf of clients. Built for companies looking to integrate our products into their offering. â",2
+Stripe,https://stripe.com,https://docs.stripe.com/api,API reference,2
+Stripe,https://stripe.com,https://stripe.com/docs/api,Common documentation path,2
+Stripe,https://www.stripe.com,https://www.stripe.com/docs/api,Common documentation path,2
+Stripe,https://stripe.com,https://docs.stripe.com/development,View developer docs,1
+Stripe,https://stripe.com,https://docs.stripe.com/no-code,Explore no-code,1
+Supabase,https://supabase.com,https://supabase.com/docs/guides/api,Data APIs Instant ready-to-use REST APIs .,2
+Supabase,https://supabase.com,https://supabase.com/solutions/developers,Developers,2
+Supabase,https://supabase.com,https://supabase.com/solutions/postgres-developers,Postgres Devs,2
+Supabase,https://www.supabase.com,https://www.supabase.com/solutions/developers,Developers,2
+Supabase,https://www.supabase.com,https://www.supabase.com/solutions/postgres-developers,Postgres Devs,2
+systeme.io,https://systeme.io,https://help.systeme.io/article/2323-how-to-create-a-public-api-key-on-systeme-io,Public API,1
+Telegram,https://core.telegram.org,https://core.telegram.org/developers/docs,Common documentation path,3
+Telegram,https://core.telegram.org,https://core.telegram.org/developers,Common documentation path,2
+Telegram,https://core.telegram.org,https://core.telegram.org/docs/api,Common documentation path,2
+Telegram,https://core.telegram.org,https://core.telegram.org/api,API,1
+Telegram,https://core.telegram.org,https://core.telegram.org#bot-api,Bot API,1
+Threads,https://developers.facebook.com,https://developers.facebook.com/docs/,Browse documentation,3
+Threads,https://developers.facebook.com,https://developers.facebook.com/social-technologies/threads-api/,Threads,3
+Threads,https://developers.facebook.com,https://developers.facebook.com/blog/post/2026/09/15/whatsapp-business-messaging-mcp-ai-agent/,"SEPTEMBER 15, 2026 Announcing WhatsApp Business Tools MCP: Set up and manage WhatsApp business from your AI agent Your AI agent can now set up WhatsApp business messaging Getting a WhatsApp Business integration running means moving between the Developer Console, Business Manager, the API reference, and your editor, then pasting an access token somewhere it shouldn't live. It's a lot of setup before you write any real code.WhatsApp Business Tools MCP changes... Developer Tools, WhatsApp",3
+Threads,https://developers.facebook.com,https://developers.facebook.com/tools/,Developer tools,2
+Threads,https://developers.facebook.com,https://developers.facebook.com/success-stories/Universal-Studios/,Universal Pictures Engaging fans through interactive multimedia messaging campaigns. Learn more,2
+Twenty,https://twenty.com,https://docs.twenty.com/developers/introduction,Developers,3
+Twenty,https://twenty.com,https://twenty.com/developers,Common documentation path,2
+Twenty,https://www.twenty.com,https://www.twenty.com/developers,Common documentation path,2
+Twenty,https://twenty.com,https://docs.twenty.com/getting-started/introduction,User Guide,1
+Twilio,https://twilio.com,https://www.twilio.com/docs/sendgrid/for-developers/sending-email/getting-started-smtp,SMTP Email API,3
+Twilio,https://twilio.com,https://www.twilio.com/en-us/developers,Developers An icon of a right chevron,2
+Twilio,https://twilio.com,https://twilio.com/en-us/developers,Developer Hub An icon of a right chevron,2
+Twilio,https://twilio.com,https://www.twilio.com/docs#developer-toolkit,Developer resources,2
+Twilio,https://twilio.com,https://www.twilio.com/docs/messaging/api,SMS API,2
+Vercel,https://vercel.com,https://vercel.com/developers/docs,Common documentation path,3
+Vercel,https://www.vercel.com,https://www.vercel.com/developers/docs,Common documentation path,3
+Vercel,https://vercel.com,https://vercel.com/docs/frameworks/backend/fastapi,FastAPI,2
+Vercel,https://vercel.com,https://vercel.com/docs/rest-api/sdk,Vercel SDK,2
+Vercel,https://www.vercel.com,https://www.vercel.com/docs/frameworks/backend/fastapi,FastAPI,2
+Vonage,https://developer.vonage.com,https://developer.vonage.com/api/video,,2
+Vonage,https://developer.vonage.com,https://developer.vonage.com/voice/voice-api/getting-started?source=voice,Getting Started with the Vonage Voice API The Vonage Voice API is the easiest way to build high-quality voice applications in the Cloud! Voice,2
+Vonage,https://developer.vonage.com,https://developer.vonage.com/voice/voice-api/code-snippets/making-calls/make-an-outbound-call-with-ncco?source=voice,Make an outbound call This code snippet demonstrates how to make an outbound call and plays a text-to-speech message when the call is answered. Voice,2
+Vonage,https://developer.vonage.com,https://developer.vonage.com/api/voice,,2
+Vonage,https://developer.vonage.com,https://developer.vonage.com/en/voice/voice-api/overview,,2
+Waterfall.io,https://waterfall.io,https://docs.waterfall.io/v1/introduction,Docs,1
+Waterfall.io,https://waterfall.io,https://docs.waterfall.io/waterfall-v1-1,View API doc,1
+WhatsApp Business,https://developers.facebook.com,https://developers.facebook.com/docs/,Browse documentation,3
+WhatsApp Business,https://developers.facebook.com,https://developers.facebook.com/social-technologies/threads-api/,Threads,3
+WhatsApp Business,https://developers.facebook.com,https://developers.facebook.com/blog/post/2026/09/15/whatsapp-business-messaging-mcp-ai-agent/,"SEPTEMBER 15, 2026 Announcing WhatsApp Business Tools MCP: Set up and manage WhatsApp business from your AI agent Your AI agent can now set up WhatsApp business messaging Getting a WhatsApp Business integration running means moving between the Developer Console, Business Manager, the API reference, and your editor, then pasting an access token somewhere it shouldn't live. It's a lot of setup before you write any real code.WhatsApp Business Tools MCP changes... Developer Tools, WhatsApp",3
+WhatsApp Business,https://developers.facebook.com,https://developers.facebook.com/tools/,Developer tools,2
+WhatsApp Business,https://developers.facebook.com,https://developers.facebook.com/success-stories/Universal-Studios/,Universal Pictures Engaging fans through interactive multimedia messaging campaigns. Learn more,2
+WooCommerce,https://woocommerce.com,https://woocommerce.com/developers,Common documentation path,2
+WooCommerce,https://www.woocommerce.com,https://www.woocommerce.com/developers,Common documentation path,2
+WooCommerce,https://woocommerce.com,https://developer.woocommerce.com/,Build the future of Open Source,1
+WooCommerce,https://woocommerce.com,https://woocommerce.com/docs,Common documentation path,1
+WooCommerce,https://woocommerce.com,https://woocommerce.com/api,Common documentation path,1
+Xero,https://developer.xero.com,https://developer.xero.com/documentation/guides/remote-mcp/overview/,RMCP Server,2
+Xero,https://developer.xero.com,https://developer.xero.com/documentation/api/accounting/overview,API reference,2
+Xero,https://developer.xero.com,https://developer.xero.com/app/manage,Log in,1
+Xero,https://developer.xero.com,https://developer.xero.com/build-for-your-own-org,Build for your own organisation,1
+Xero,https://developer.xero.com,https://developer.xero.com/build-for-many-orgs  ,Build an app for many organisations,1
+YouTube Transcript,https://transcriptapi.com,https://transcriptapi.com/developers/docs,Common documentation path,4
+YouTube Transcript,https://www.transcriptapi.com,https://www.transcriptapi.com/developers/docs,Common documentation path,4
+YouTube Transcript,https://transcriptapi.com,https://transcriptapi.com/docs/mcp/chatgpt/,,3
+YouTube Transcript,https://transcriptapi.com,https://transcriptapi.com/docs/mcp/claude/,,3
+YouTube Transcript,https://transcriptapi.com,https://transcriptapi.com/docs/mcp/#get_youtube_transcript,MCP Tool,3
+Zendesk,https://zendesk.com,https://zendesk.com/in/developers/,API and developers,2
+Zendesk,https://www.zendesk.com,https://www.zendesk.com/developers/,API and developers,2
+Zendesk,https://zendesk.com,https://zendesk.com/developers,Common documentation path,2
+Zendesk,https://zendesk.com,https://zendesk.com/api,Common documentation path,1
+Zendesk,https://www.zendesk.com,https://www.zendesk.com/api,Common documentation path,1
+Zoho Cliq,https://zoho.com,https://zoho.com/developer,Common documentation path,1
+Zoho Cliq,https://www.zoho.com,https://www.zoho.com/developer,Common documentation path,1
+Zoho CRM,https://zoho.com,https://zoho.com/developer,Common documentation path,1
+Zoho CRM,https://www.zoho.com,https://www.zoho.com/developer,Common documentation path,1

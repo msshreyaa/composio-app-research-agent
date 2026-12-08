@@ -1,0 +1,5 @@
+APP: Airtable
+URL: https://airtable.com/developers/web/api/introduction
+TITLE: Airtable Web API
+
+Airtable Web API Your browser version is not supported. Try our desktop apps ! Alternatively, use the latest version of Chrome , Firefox , Safari, or Edge instead.

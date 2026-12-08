@@ -1,0 +1,5 @@
+APP: Gorgias
+URL: https://developers.gorgias.com/
+TITLE: Gorgias Developers
+
+Gorgias Developers For AI agents: the docs index is at https://developers.gorgias.com/llms.txt. Append .md to any documentation page URL to get its markdown version. Jump to Content Home Quickstart API Reference Changelog Home Build on Gorgias Guides and API reference to connect your app to Gorgias and the ecommerce brands that run on it. Start building Browse the App Store Home Quickstart API Reference Changelog Ship an integration in three steps Build a public app to reach thousands of brands through the Gorgias App Store, or a private app for your own support team. 1. Join the Developer Portal Public apps only. Create a partner account to get listed in the App Store. Building a private app? Skip to step 2. 2. Build your app Start with the Quickstart , then find every endpoint in the API reference . 3. Submit for review We review public apps and tell you when yours is live in the App Store . Private apps skip review and work right away. Know about API changes before they ship One email a month on upcoming and breaking API changes. Subscribe

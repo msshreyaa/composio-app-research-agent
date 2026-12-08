@@ -1,0 +1,5 @@
+APP: Airtable
+URL: https://airtable.com/developers/apps
+TITLE: Airtable Blocks SDK
+
+Airtable Blocks SDK Your browser version is not supported. Try our desktop apps ! Alternatively, use the latest version of Chrome , Firefox , Safari, or Edge instead.

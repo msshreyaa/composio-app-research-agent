@@ -1,0 +1,5 @@
+APP: Brex
+URL: https://developer.brex.com/openapi/accounting_api
+TITLE: Accounting API
+
+Accounting API Skip to content API Guides Examples No-Code Options Support Changelog Search Login Overview APIs Accounting Accounting Accounting Amortization Accounting VAT Budgets & Limits Expenses Fields Onboarding Payments Team Transactions Travel Webhooks Brex MCP No-Code Options Community Supported Libraries Support APIs Accounting Budgets & Limits Expenses Fields Onboarding Payments Team Transactions Travel Webhooks / Accounting Accounting API (2026-09-28) Copy The Accounting API allows you to manage accounting data for connecting to your accounting system. Download OpenAPI description accounting_api.json accounting_api.yaml Overview URL https://developer.brex.com Brex API Support developer-support@brex.com License Brex Access Agreement Languages Servers Brex API https://api.brex.com Copyright © Brex LLC 2019–2026. All rights reserved. Ask AI

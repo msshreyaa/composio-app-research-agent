@@ -1,0 +1,5 @@
+APP: Gorgias
+URL: https://docs.gorgias.com/en-US
+TITLE: Gorgias Help Center
+
+Gorgias Help Center What's new Academy Community Developer docs Main website What's new Academy Community Developer docs Main website English (US) Hello! How can we help you today? Search Get more information Categories Get started 1 category • 8 articles Resources 2 categories • 3 articles AI Agent & automation features 11 categories Knowledge 7 articles Daily operations 2 categories • 5 articles Account setup 11 categories • 15 articles Integrations (Apps) 16 categories • 2 articles Reporting 1 category • 6 articles Resources Academy Community App store Roadmap Customer stories Company About us Blog Careers Find a partner Become a partner Book a demo Help Contact Support API docs Status Terms of use Privacy policy Report a concern Love Gorgias? Refer a friend, receive $50 and get up to $3000 Refer now

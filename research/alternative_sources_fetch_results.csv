@@ -1,0 +1,9 @@
+app_name,url,status,http_status,title,characters,text_file,error
+Salesforce Commerce Cloud,https://developer.salesforce.com/docs/commerce/commerce-api/references,Failed,403,,0,,403 Client Error: Forbidden for url: https://developer.salesforce.com/docs/commerce/commerce-api/references
+Salesforce Commerce Cloud,https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization,Failed,403,,0,,403 Client Error: Forbidden for url: https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization
+Salesforce Commerce Cloud,https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization-for-admin-apis.html,Failed,403,,0,,403 Client Error: Forbidden for url: https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization-for-admin-apis.html
+Binance,https://developers.binance.com/en/docs/products/spot/rest-api,Failed,,,0,,"HTTPSConnectionPool(host='developers.binance.com', port=443): Max retries exceeded with url: /en/docs/products/spot/rest-api (Caused by ConnectTimeoutError(<HTTPSConnection(host='developers.binance.com', port=443) at 0x247f6cba480>, 'Connection to de"
+QuickBooks,https://developer.intuit.com/app/developer/qbo/docs/,Success,200,Intuit Developer,62,research\fetched_alternative_sources\05_QuickBooks.txt,
+QuickBooks,https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization/oauth-2.0,Success,200,Intuit Developer,62,research\fetched_alternative_sources\06_QuickBooks.txt,
+QuickBooks,https://developer.intuit.com/app/developer/qbo/docs/get-started/get-client-id-and-client-secret,Success,200,Intuit Developer,62,research\fetched_alternative_sources\07_QuickBooks.txt,
+Otter AI,https://help.otter.ai/hc/en-us/articles/36130822688279-Otter-ai-Public-API,Failed,403,,0,,403 Client Error: Forbidden for url: https://help.otter.ai/hc/en-us/articles/36130822688279-Otter-ai-Public-API

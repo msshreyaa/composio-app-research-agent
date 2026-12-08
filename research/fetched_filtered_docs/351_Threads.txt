@@ -1,0 +1,5 @@
+APP: Threads
+URL: https://developers.facebook.com/tools/
+TITLE: Developer Tools - Meta for Developers
+
+Developer Tools - Meta for Developers Developer Tools Graph API Explorer Test, create, and authenticate Graph API calls and debug responses. Sharing Debugger Preview how your content will look when it's shared to Facebook. Access Token Debugger See detailed info for an access token. Other Developer Tools Access Token Tool Generate user and app access tokens for testing. API Upgrade Tool See which API calls are affected by changes in newer versions of the API and learn what changes you need to make to upgrade. App Ads Helper Check the performance of your mobile app ads, see the latest install events, and verify that app events and deep links are working. Lead Ads RTU Debug Tool Make sure your API or CRM integration is set up correctly and receiving data. Publisher Onboarding Debugger Use this tool to verify your bidding integration. Publisher Bid Token Debugger Use this tool to verify your bid token information. Publisher Bid Request Debugger Use this tool to verify your bid request information. Business Tools Ads Manager Monetization Manager Business Manager

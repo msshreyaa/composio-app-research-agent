@@ -1,0 +1,5 @@
+APP: Jira
+URL: https://developer.atlassian.com/support
+TITLE: Developer and marketplace support
+
+Developer and marketplace support Developer Documentation Resources News and Updates Sign in Developer Sign in DOCUMENTATION Cloud Data Center Resources News and Updates Get support Sign in Developer Sign in DOCUMENTATION Cloud Data Center Resources News and Updates Get support Sign in 📢 We've moved! Our support portal has a new home. Please submit all new support requests via the Contact Support form. Learn more about the new platform experience. Go to new support portal Changelog System status Privacy Notice at Collection Developer Terms Trademark Cookie preferences © 2026 Atlassian

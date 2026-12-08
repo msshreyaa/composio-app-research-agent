@@ -1,0 +1,39 @@
+EVIDENCE QUALITY REPORT
+=======================
+
+Total evidence clues: 8633
+Apps represented: 93
+Unique evidence sentences: 5591
+Repeated sentence occurrences: 3042
+
+CLUES BY CATEGORY
+API: 4047
+API capabilities: 3679
+MCP: 1650
+Authentication: 1334
+Webhooks: 504
+Access restrictions: 447
+
+TOP 10 APPS BY CLUE COUNT
+Coda: 1088
+Slack: 589
+Klaviyo: 517
+BigCommerce: 464
+Snowflake: 305
+Cloudflare: 292
+Devin: 208
+Bright Data: 192
+Firecrawl: 180
+SE Ranking: 180
+
+BOTTOM 10 APPS BY CLUE COUNT
+Xero: 9
+Gorgias: 7
+Grain: 7
+HubSpot: 6
+Podio: 6
+Harvest: 4
+Lark: 2
+GoHighLevel: 1
+iPayX: 1
+QuickBooks: 1

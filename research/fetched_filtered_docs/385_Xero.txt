@@ -1,0 +1,5 @@
+APP: Xero
+URL: https://developer.xero.com/documentation/api/accounting/overview
+TITLE: Accounting API Overview â Xero Developer
+
+Accounting API Overview â Xero Developer

@@ -1,0 +1,5 @@
+APP: iPayX
+URL: https://ipayx.ai/developers/docs
+TITLE: iPayX Protocol — FINTRAC-registered FX forensic audit layer
+
+iPayX Protocol — FINTRAC-registered FX forensic audit layer

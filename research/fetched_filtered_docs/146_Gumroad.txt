@@ -1,0 +1,5 @@
+APP: Gumroad
+URL: https://gumroad.com/docs
+TITLE: dgcs
+
+dgcs

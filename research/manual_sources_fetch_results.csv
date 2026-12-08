@@ -1,0 +1,9 @@
+app_name,url,status,http_status,title,characters,text_file,error
+Salesforce Commerce Cloud,https://developer.salesforce.com/docs/commerce/commerce-api/guide/scapi-get-started.html,Failed,403,,0,,403 Client Error: Forbidden for url: https://developer.salesforce.com/docs/commerce/commerce-api/guide/scapi-get-started.html
+DataForSEO,https://docs.dataforseo.com/v3/,Success,200,DataForSEO API v3 Documentation: SEO Data API Reference,13307,research\fetched_manual_sources\02_DataForSEO.txt,
+Monday.com,https://developer.monday.com/api-reference,Success,200,monday.com Platform API,3355,research\fetched_manual_sources\03_Monday_com.txt,
+Monday.com,https://developer.monday.com/api-reference/docs/authentication,Success,200,Authentication,7457,research\fetched_manual_sources\04_Monday_com.txt,
+Binance,https://developers.binance.com/en/docs/introduction,Failed,,,0,,"HTTPSConnectionPool(host='developers.binance.com', port=443): Max retries exceeded with url: /en/docs/introduction (Caused by ConnectTimeoutError(<HTTPSConnection(host='developers.binance.com', port=443) at 0x21fb6e1e810>, 'Connection to developers.b"
+PitchBook,https://pitchbook.com/help/PitchBook-api,Failed,403,,0,,403 Client Error: Forbidden for url: https://pitchbook.com/help/PitchBook-api
+Consensus,https://help.consensus.app/en/articles/16516328-the-consensus-api,Failed,403,,0,,403 Client Error: Forbidden for url: https://help.consensus.app/en/articles/16516328-the-consensus-api
+Grain,https://developers.grain.com/,Success,200,Overview â Grain Developers,1506,research\fetched_manual_sources\08_Grain.txt,

@@ -1,0 +1,5 @@
+APP: Brex
+URL: https://developer.brex.com/openapi/budgets_api
+TITLE: Budgets API
+
+Budgets API Skip to content API Guides Examples No-Code Options Support Changelog Search Login Overview APIs Accounting Budgets & Limits Spend Limits (v1) Budget Programs Budgets Spend Limits (v2) Expenses Fields Onboarding Payments Team Transactions Travel Webhooks Brex MCP No-Code Options Community Supported Libraries Support APIs Budgets & Limits Accounting Expenses Fields Onboarding Payments Team Transactions Travel Webhooks / Budgets & Limits Budgets API (1.0) Copy The budgets API lets you manage your Brex Budgets and Spend Limits. Download OpenAPI description budgets_api.json budgets_api.yaml Overview URL https://brex.com Admin developer-support@brex.com Languages Servers Production https://api.brex.com Staging (Note: This is not a sandbox. It will not work with customer tokens.) https://api-staging.brex.com Copyright © Brex LLC 2019–2026. All rights reserved. Ask AI

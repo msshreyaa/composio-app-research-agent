@@ -1,0 +1,5 @@
+APP: Telegram
+URL: https://core.telegram.org/docs/api
+TITLE: Page not found
+
+Page not found Follow on X Home FAQ Apps API Protocol Schema Page not found The page has not been saved Telegram Telegram is a cloud-based mobile and desktop messaging app with a focus on security and speed. About FAQ Privacy Press Mobile Apps iPhone/iPad Android Mobile Web Desktop Apps PC/Mac/Linux macOS Web-browser Platform API Translations Instant View About Blog Press Safety

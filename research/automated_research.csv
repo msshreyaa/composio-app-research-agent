@@ -1,0 +1,101 @@
+app_name,category,documentation_pages_found,pages_fetched,auth_and_api_clues,evidence_urls,fetch_errors,research_status
+Salesforce,CRM and Sales,2,0,No clues found,,https://developer.salesforce.com/blogs: 403 Client Error: Forbidden for url: https://developer.salesforce.com/blogs; https://developer.salesforce.com/docs: 403 Client Error: Forbidden for url: https://developer.salesforce.com/docs,Needs manual verification
+HubSpot,CRM and Sales,1,1,webhooks,https://developers.hubspot.com,,Needs manual verification
+Pipedrive,CRM and Sales,2,2,oauth; mcp; webhooks,https://www.pipedrive.com/en/features/mcp-server; https://developers.pipedrive.com,,Needs manual verification
+Attio,CRM and Sales,4,4,oauth; api_key; access_token; mcp; webhooks; rest,https://www.attio.com/platform/mcp; https://www.attio.com/platform/developers; https://docs.attio.com; https://attio.com/apps/zapier,,Needs manual verification
+Twenty,CRM and Sales,2,2,oauth; webhooks; graphql,https://docs.twenty.com/developers/introduction; https://docs.twenty.com/getting-started/introduction,,Needs manual verification
+Podio,CRM and Sales,0,0,No clues found,,,Needs manual verification
+Zoho CRM,CRM and Sales,0,0,No clues found,,,Needs manual verification
+Close,CRM and Sales,0,0,No clues found,,,Needs manual verification
+Copper,CRM and Sales,0,0,No clues found,,,Needs manual verification
+DealCloud,CRM and Sales,0,0,No clues found,,,Needs manual verification
+Zendesk,Support and Helpdesk,0,0,No clues found,,,Needs manual verification
+Intercom,Support and Helpdesk,0,0,No clues found,,,Needs manual verification
+Freshdesk,Support and Helpdesk,0,0,No clues found,,,Needs manual verification
+Front,Support and Helpdesk,0,0,No clues found,,,Needs manual verification
+Pylon,Support and Helpdesk,0,0,No clues found,,,Needs manual verification
+LiveAgent,Support and Helpdesk,0,0,No clues found,,,Needs manual verification
+Plain,Support and Helpdesk,0,0,No clues found,,,Needs manual verification
+Help Scout,Support and Helpdesk,0,0,No clues found,,,Needs manual verification
+Gorgias,Support and Helpdesk,0,0,No clues found,,,Needs manual verification
+Gladly,Support and Helpdesk,0,0,No clues found,,,Needs manual verification
+Slack,Communications and Messaging,0,0,No clues found,,,Needs manual verification
+Twilio,Communications and Messaging,0,0,No clues found,,,Needs manual verification
+Zoho Cliq,Communications and Messaging,0,0,No clues found,,,Needs manual verification
+Lark,Communications and Messaging,0,0,No clues found,,,Needs manual verification
+Pumble,Communications and Messaging,0,0,No clues found,,,Needs manual verification
+Discord,Communications and Messaging,0,0,No clues found,,,Needs manual verification
+Telegram,Communications and Messaging,0,0,No clues found,,,Needs manual verification
+WhatsApp Business,Communications and Messaging,0,0,No clues found,,,Needs manual verification
+Aircall,Communications and Messaging,0,0,No clues found,,,Needs manual verification
+Vonage,Communications and Messaging,0,0,No clues found,,,Needs manual verification
+Google Ads,"Marketing, Ads, Email and Social",0,0,No clues found,,,Needs manual verification
+Meta Ads,"Marketing, Ads, Email and Social",0,0,No clues found,,,Needs manual verification
+LinkedIn Ads,"Marketing, Ads, Email and Social",0,0,No clues found,,,Needs manual verification
+GoHighLevel,"Marketing, Ads, Email and Social",0,0,No clues found,,,Needs manual verification
+Mailchimp,"Marketing, Ads, Email and Social",0,0,No clues found,,,Needs manual verification
+Klaviyo,"Marketing, Ads, Email and Social",0,0,No clues found,,,Needs manual verification
+systeme.io,"Marketing, Ads, Email and Social",0,0,No clues found,,,Needs manual verification
+Pinterest,"Marketing, Ads, Email and Social",0,0,No clues found,,,Needs manual verification
+Threads,"Marketing, Ads, Email and Social",0,0,No clues found,,,Needs manual verification
+SendGrid,"Marketing, Ads, Email and Social",0,0,No clues found,,,Needs manual verification
+Shopify,Ecommerce,0,0,No clues found,,,Needs manual verification
+WooCommerce,Ecommerce,0,0,No clues found,,,Needs manual verification
+BigCommerce,Ecommerce,0,0,No clues found,,,Needs manual verification
+Salesforce Commerce Cloud,Ecommerce,0,0,No clues found,,,Needs manual verification
+Magento,Ecommerce,0,0,No clues found,,,Needs manual verification
+Squarespace,Ecommerce,0,0,No clues found,,,Needs manual verification
+Ecwid,Ecommerce,0,0,No clues found,,,Needs manual verification
+Gumroad,Ecommerce,0,0,No clues found,,,Needs manual verification
+Amazon Selling Partner,Ecommerce,0,0,No clues found,,,Needs manual verification
+Fanbasis,Ecommerce,0,0,No clues found,,,Needs manual verification
+DataForSEO,"Data, SEO and Scraping",0,0,No clues found,,,Needs manual verification
+SE Ranking,"Data, SEO and Scraping",0,0,No clues found,,,Needs manual verification
+Ahrefs,"Data, SEO and Scraping",0,0,No clues found,,,Needs manual verification
+MrScraper,"Data, SEO and Scraping",0,0,No clues found,,,Needs manual verification
+Apify,"Data, SEO and Scraping",0,0,No clues found,,,Needs manual verification
+Firecrawl,"Data, SEO and Scraping",0,0,No clues found,,,Needs manual verification
+Bright Data,"Data, SEO and Scraping",0,0,No clues found,,,Needs manual verification
+Sherlock,"Data, SEO and Scraping",0,0,No clues found,,,Needs manual verification
+Waterfall.io,"Data, SEO and Scraping",0,0,No clues found,,,Needs manual verification
+Clay,"Data, SEO and Scraping",0,0,No clues found,,,Needs manual verification
+GitHub,"Developer, Infra and Data platforms",0,0,No clues found,,,Needs manual verification
+Vercel,"Developer, Infra and Data platforms",0,0,No clues found,,,Needs manual verification
+Netlify,"Developer, Infra and Data platforms",0,0,No clues found,,,Needs manual verification
+Cloudflare,"Developer, Infra and Data platforms",0,0,No clues found,,,Needs manual verification
+Supabase,"Developer, Infra and Data platforms",0,0,No clues found,,,Needs manual verification
+Neo4j,"Developer, Infra and Data platforms",0,0,No clues found,,,Needs manual verification
+Snowflake,"Developer, Infra and Data platforms",0,0,No clues found,,,Needs manual verification
+MongoDB Atlas,"Developer, Infra and Data platforms",0,0,No clues found,,,Needs manual verification
+Datadog,"Developer, Infra and Data platforms",0,0,No clues found,,,Needs manual verification
+Sentry,"Developer, Infra and Data platforms",0,0,No clues found,,,Needs manual verification
+Notion,Productivity and Project Management,0,0,No clues found,,,Needs manual verification
+Airtable,Productivity and Project Management,0,0,No clues found,,,Needs manual verification
+Linear,Productivity and Project Management,0,0,No clues found,,,Needs manual verification
+Jira,Productivity and Project Management,0,0,No clues found,,,Needs manual verification
+Asana,Productivity and Project Management,0,0,No clues found,,,Needs manual verification
+Monday.com,Productivity and Project Management,0,0,No clues found,,,Needs manual verification
+ClickUp,Productivity and Project Management,0,0,No clues found,,,Needs manual verification
+Coda,Productivity and Project Management,0,0,No clues found,,,Needs manual verification
+Smartsheet,Productivity and Project Management,0,0,No clues found,,,Needs manual verification
+Harvest,Productivity and Project Management,0,0,No clues found,,,Needs manual verification
+Stripe,Finance and Fintech,0,0,No clues found,,,Needs manual verification
+Plaid,Finance and Fintech,0,0,No clues found,,,Needs manual verification
+Binance,Finance and Fintech,0,0,No clues found,,,Needs manual verification
+Paygent Connect,Finance and Fintech,0,0,No clues found,,,Needs manual verification
+iPayX,Finance and Fintech,0,0,No clues found,,,Needs manual verification
+QuickBooks,Finance and Fintech,0,0,No clues found,,,Needs manual verification
+Xero,Finance and Fintech,0,0,No clues found,,,Needs manual verification
+Brex,Finance and Fintech,0,0,No clues found,,,Needs manual verification
+Ramp,Finance and Fintech,0,0,No clues found,,,Needs manual verification
+PitchBook,Finance and Fintech,0,0,No clues found,,,Needs manual verification
+NotebookLM,"AI, Research and Media-native",0,0,No clues found,,,Needs manual verification
+Otter AI,"AI, Research and Media-native",0,0,No clues found,,,Needs manual verification
+Fathom,"AI, Research and Media-native",0,0,No clues found,,,Needs manual verification
+Consensus,"AI, Research and Media-native",0,0,No clues found,,,Needs manual verification
+Reducto,"AI, Research and Media-native",0,0,No clues found,,,Needs manual verification
+Devin,"AI, Research and Media-native",0,0,No clues found,,,Needs manual verification
+Higgsfield,"AI, Research and Media-native",0,0,No clues found,,,Needs manual verification
+Mermaid CLI,"AI, Research and Media-native",0,0,No clues found,,,Needs manual verification
+YouTube Transcript,"AI, Research and Media-native",0,0,No clues found,,,Needs manual verification
+Grain,"AI, Research and Media-native",0,0,No clues found,,,Needs manual verification

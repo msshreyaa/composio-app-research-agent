@@ -1,0 +1,407 @@
+app_name,url,source_type,title,characters,text_file
+Ahrefs,https://docs.ahrefs.com/api,Main discovery,,0,research\fetched_filtered_docs\001_Ahrefs.txt
+Ahrefs,https://ahrefs.com/seo-mcp,Main discovery,Ahrefs SEO MCP | SEO & AEO Data in ChatGPT and Claude,7978,research\fetched_filtered_docs\002_Ahrefs.txt
+Ahrefs,https://ahrefs.com/seo-api,Main discovery,Ahrefs SEO API: SEO & AEO Data API for Developers,13892,research\fetched_filtered_docs\003_Ahrefs.txt
+Ahrefs,https://www.ahrefs.com/seo-mcp,Main discovery,Ahrefs SEO MCP | SEO & AEO Data in ChatGPT and Claude,7978,research\fetched_filtered_docs\004_Ahrefs.txt
+Ahrefs,https://www.ahrefs.com/seo-api,Main discovery,Ahrefs SEO API: SEO & AEO Data API for Developers,13892,research\fetched_filtered_docs\005_Ahrefs.txt
+Aircall,https://aircall.io/integrations/zapier/,Main discovery,Zapier & Aircall | Aircall,5174,research\fetched_filtered_docs\006_Aircall.txt
+Aircall,https://developer.aircall.io/,Main discovery,Aircall for Developers,4108,research\fetched_filtered_docs\007_Aircall.txt
+Aircall,https://www.aircall.io/integrations/zapier/,Main discovery,Zapier & Aircall | Aircall,5174,research\fetched_filtered_docs\008_Aircall.txt
+Airtable,https://airtable.com/developers/web/api/introduction,Main discovery,Airtable Web API,163,research\fetched_filtered_docs\009_Airtable.txt
+Airtable,https://airtable.com/developers/apps,Main discovery,Airtable Blocks SDK,166,research\fetched_filtered_docs\010_Airtable.txt
+Airtable,https://airtable.com/developers/scripting,Main discovery,Airtable Scripting,165,research\fetched_filtered_docs\011_Airtable.txt
+Airtable,https://airtable.com/developers,Main discovery,Overview - Airtable Developers,4241,research\fetched_filtered_docs\012_Airtable.txt
+Airtable,https://www.airtable.com/developers,Main discovery,Overview - Airtable Developers,4241,research\fetched_filtered_docs\013_Airtable.txt
+Amazon Selling Partner,https://developer-docs.amazon.com/sp-api,Main discovery,Selling Partner API,6003,research\fetched_filtered_docs\014_Amazon_Selling_Partner.txt
+Amazon Selling Partner,https://developer-docs.amazon.com/sp-api/docs/policies-and-agreements,Main discovery,Policies and Agreements,22788,research\fetched_filtered_docs\015_Amazon_Selling_Partner.txt
+Amazon Selling Partner,https://developer-docs.amazon.com/developers,Main discovery,Page Not Found,1083,research\fetched_filtered_docs\016_Amazon_Selling_Partner.txt
+Amazon Selling Partner,https://developer-docs.amazon.com/api,Main discovery,Page Not Found,1083,research\fetched_filtered_docs\017_Amazon_Selling_Partner.txt
+Amazon Selling Partner,https://developer-docs.amazon.com/docs/api,Main discovery,Page Not Found,1083,research\fetched_filtered_docs\018_Amazon_Selling_Partner.txt
+Apify,https://docs.apify.com/mcp,Main discovery,Apify MCP server | Platform | Apify Documentation,19675,research\fetched_filtered_docs\019_Apify.txt
+Apify,https://apify.com/partners/actor-developers,Main discovery,Publish a tool once. Earn every time it runs. · Apify,8579,research\fetched_filtered_docs\020_Apify.txt
+Apify,https://docs.apify.com,Main discovery,Apify Documentation,3991,research\fetched_filtered_docs\021_Apify.txt
+Apify,https://docs.apify.com/get-started,Main discovery,What is Apify | Platform | Apify Documentation,3730,research\fetched_filtered_docs\022_Apify.txt
+Apify,https://docs.apify.com/actors,Main discovery,Actors | Platform | Apify Documentation,3102,research\fetched_filtered_docs\023_Apify.txt
+Asana,https://developers.asana.com/docs,Main discovery,Build an app with Asana,7809,research\fetched_filtered_docs\024_Asana.txt
+Asana,https://developers.asana.com/docs/overview,Main discovery,Build an app with Asana,7809,research\fetched_filtered_docs\025_Asana.txt
+Asana,https://forum.asana.com/c/developersapi/24,Main discovery,Latest API & Developers topics - Asana Community,3436,research\fetched_filtered_docs\026_Asana.txt
+Asana,https://developers.asana.com/docs/quick-start,Main discovery,Quick start guide,25097,research\fetched_filtered_docs\027_Asana.txt
+Asana,https://developers.asana.com/docs/export-project-statuses-to-csv,Main discovery,Export project statuses to CSV,25323,research\fetched_filtered_docs\028_Asana.txt
+Attio,https://attio.com/platform/developers,Main discovery,Developer Platform | Attio,6241,research\fetched_filtered_docs\029_Attio.txt
+Attio,https://www.attio.com/platform/developers,Main discovery,Developer Platform | Attio,6241,research\fetched_filtered_docs\030_Attio.txt
+Attio,https://attio.com/developers,Main discovery,Developer Platform | Attio,6241,research\fetched_filtered_docs\031_Attio.txt
+Attio,https://www.attio.com/developers,Main discovery,Developer Platform | Attio,6241,research\fetched_filtered_docs\032_Attio.txt
+Attio,https://attio.com/platform/mcp,Main discovery,MCP | Attio,3403,research\fetched_filtered_docs\033_Attio.txt
+BigCommerce,https://developer.bigcommerce.com/developer/docs/overview/quick-start#generate-api-credentials,Main discovery,BigCommerce Developers - BigCommerce Docs,7818,research\fetched_filtered_docs\034_BigCommerce.txt
+BigCommerce,https://developer.bigcommerce.com/developer/docs/overview/quick-start#make-your-first-api-call,Main discovery,BigCommerce Developers - BigCommerce Docs,7818,research\fetched_filtered_docs\035_BigCommerce.txt
+BigCommerce,https://developer.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts#api-accounts,Main discovery,API Accounts - BigCommerce Docs,38030,research\fetched_filtered_docs\036_BigCommerce.txt
+BigCommerce,https://developer.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts#creating-store-level-api-credentials,Main discovery,API Accounts - BigCommerce Docs,38030,research\fetched_filtered_docs\037_BigCommerce.txt
+BigCommerce,https://developer.bigcommerce.com/developer/docs/storefront/guides/graphql-storefront-api,Main discovery,GraphQL Storefront API overview - BigCommerce Docs,20763,research\fetched_filtered_docs\038_BigCommerce.txt
+Brex,https://developer.brex.com/docs/mcp,Main discovery,Brex MCP,21737,research\fetched_filtered_docs\039_Brex.txt
+Brex,https://developer.brex.com/docs/postman,Main discovery,Get started with Postman,2509,research\fetched_filtered_docs\040_Brex.txt
+Brex,https://developer.brex.com/docs/support,Main discovery,Contact Us,2106,research\fetched_filtered_docs\041_Brex.txt
+Brex,https://developer.brex.com/openapi/accounting_api,Main discovery,Accounting API,860,research\fetched_filtered_docs\042_Brex.txt
+Brex,https://developer.brex.com/openapi/budgets_api,Main discovery,Budgets API,885,research\fetched_filtered_docs\043_Brex.txt
+Bright Data,https://brightdata.com/products/serp-api,Main discovery,SERP API - 5K Requests/Month for Free,29452,research\fetched_filtered_docs\044_Bright_Data.txt
+Bright Data,https://brightdata.com/products/serp-api/google-search,Main discovery,Google Search API - 5K requests/Month for Free,31521,research\fetched_filtered_docs\045_Bright_Data.txt
+Bright Data,https://brightdata.com/products/serp-api/bing-search,Main discovery,Bing Search API - 5K requests/Month for Free,31169,research\fetched_filtered_docs\046_Bright_Data.txt
+Bright Data,https://brightdata.com/products/serp-api/duckduckgo-search,Main discovery,DuckDuckGo Search API - 5K requests/Month for Free,26513,research\fetched_filtered_docs\047_Bright_Data.txt
+Bright Data,https://brightdata.com/products/serp-api/yandex-search,Main discovery,Yandex Search API - Yandex SERP API - 5K requests/Month for Free,24866,research\fetched_filtered_docs\048_Bright_Data.txt
+Clay,https://clay.com/mcp,Main discovery,Clay MCP Give reps the best prospecting data in their AI tools | clay.com,8622,research\fetched_filtered_docs\049_Clay.txt
+Clay,https://www.clay.com/mcp,Main discovery,Clay MCP Give reps the best prospecting data in their AI tools | clay.com,8622,research\fetched_filtered_docs\050_Clay.txt
+Clay,https://clay.com/docs,Main discovery,Clay University | Documentation for Clay GTM Engineers,3727,research\fetched_filtered_docs\051_Clay.txt
+Clay,https://www.clay.com/docs,Main discovery,Clay University | Documentation for Clay GTM Engineers,3727,research\fetched_filtered_docs\052_Clay.txt
+ClickUp,https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server,Main discovery,ClickUp's MCP Server,6297,research\fetched_filtered_docs\053_ClickUp.txt
+ClickUp,https://clickup.com/features/docs,Main discovery,Docs in ClickUp | ClickUp,4767,research\fetched_filtered_docs\054_ClickUp.txt
+ClickUp,https://developer.clickup.com/,Main discovery,ClickUp,779,research\fetched_filtered_docs\055_ClickUp.txt
+ClickUp,https://www.clickup.com/features/docs,Main discovery,Docs in ClickUp | ClickUp,4767,research\fetched_filtered_docs\056_ClickUp.txt
+ClickUp,https://clickup.com/docs,Main discovery,Docs in ClickUp | ClickUp,4767,research\fetched_filtered_docs\057_ClickUp.txt
+Close,https://developer.close.com/mcp,Main discovery,Close MCP Server | Close | Developer API Documentation,9054,research\fetched_filtered_docs\058_Close.txt
+Close,https://close.com/mcp,Main discovery,Close MCP Server: Connect Your CRM to Claude and ChatGPT | Close,14453,research\fetched_filtered_docs\059_Close.txt
+Close,https://close.com/integrations/zapier,Main discovery,Zapier CRM Integration,5069,research\fetched_filtered_docs\060_Close.txt
+Close,https://developer.close.com/,Main discovery,Close Developer Platform | Close | Developer API Documentation,2998,research\fetched_filtered_docs\061_Close.txt
+Close,https://www.close.com/mcp,Main discovery,Close MCP Server: Connect Your CRM to Claude and ChatGPT | Close,14453,research\fetched_filtered_docs\062_Close.txt
+Cloudflare,https://developers.cloudflare.com/api/,Main discovery,API Reference | Cloudflare API,412537,research\fetched_filtered_docs\063_Cloudflare.txt
+Cloudflare,https://developers.cloudflare.com/fundamentals/api/reference/sdks/,Main discovery,SDKs Â· Cloudflare Fundamentals docs,6073,research\fetched_filtered_docs\064_Cloudflare.txt
+Cloudflare,https://developers.cloudflare.com/api-shield/,Main discovery,Overview Â· Cloudflare API Shield docs,5178,research\fetched_filtered_docs\065_Cloudflare.txt
+Cloudflare,https://developers.cloudflare.com/docs,Main discovery,Docs directory | Cloudflare Docs,13225,research\fetched_filtered_docs\066_Cloudflare.txt
+Cloudflare,https://developers.cloudflare.com/,Main discovery,Cloudflare Developer Docs | Cloudflare Docs,11041,research\fetched_filtered_docs\067_Cloudflare.txt
+Coda,https://coda.io/developers/apis/v1,Main discovery,Superhuman Docs API (v1) Reference Documentation,143230,research\fetched_filtered_docs\068_Coda.txt
+Coda,https://coda.io/developers,Main discovery,Superhuman Docs API (v1) Reference Documentation,143230,research\fetched_filtered_docs\069_Coda.txt
+Coda,https://www.coda.io/developers,Main discovery,Superhuman Docs API (v1) Reference Documentation,143230,research\fetched_filtered_docs\070_Coda.txt
+Coda,https://blog.superhuman.com/introducing-superhuman-docs/?utm_source=sanity&utm_medium=web-module&utm_campaign=docs-rebrand-2026&utm_bu=docs,Main discovery,Coda is now Superhuman Docs — the best place for teams and AI to work together,17614,research\fetched_filtered_docs\071_Coda.txt
+Coda,https://coda.io/product/docs-and-team-hubs,Main discovery,"Docs, wikis, and team hubs designed for collaboration - Coda",4019,research\fetched_filtered_docs\072_Coda.txt
+Copper,https://developer.copper.com/,Main discovery,Getting started - Copper Developer API,5612,research\fetched_filtered_docs\073_Copper.txt
+Datadog,https://docs.datadoghq.com/internal_developer_portal/use_cases/api_management,Main discovery,Simplify API Management,52780,research\fetched_filtered_docs\074_Datadog.txt
+Datadog,https://docs.datadoghq.com/developers,Main discovery,Extend Datadog,62692,research\fetched_filtered_docs\075_Datadog.txt
+Datadog,https://docs.datadoghq.com/api/,Main discovery,Datadog API Reference,17554,research\fetched_filtered_docs\076_Datadog.txt
+Datadog,https://docs.datadoghq.com/getting_started/api/,Main discovery,Using Postman with Datadog APIs,54755,research\fetched_filtered_docs\077_Datadog.txt
+Datadog,https://docs.datadoghq.com/getting_started/internal_developer_portal/,Main discovery,Getting Started with Internal Developer Portal,58092,research\fetched_filtered_docs\078_Datadog.txt
+DealCloud,https://api.docs.dealcloud.com/mcp,Main discovery,DealCloud MCP Server - DealCloud API Docs,7339,research\fetched_filtered_docs\079_DealCloud.txt
+DealCloud,https://api.docs.dealcloud.com/mcp/getting-started,Main discovery,Getting Started with DealCloud MCP - DealCloud API Docs,7598,research\fetched_filtered_docs\080_DealCloud.txt
+DealCloud,https://api.docs.dealcloud.com/mcp/connections,Main discovery,Connecting AI Clients - DealCloud API Docs,11765,research\fetched_filtered_docs\081_DealCloud.txt
+DealCloud,https://api.docs.dealcloud.com/mcp/authentication,Main discovery,Authentication - DealCloud API Docs,7429,research\fetched_filtered_docs\082_DealCloud.txt
+DealCloud,https://api.docs.dealcloud.com/mcp/tools,Main discovery,MCP Tools - DealCloud API Docs,7527,research\fetched_filtered_docs\083_DealCloud.txt
+Devin,https://docs.devin.ai/api-reference/overview,Main discovery,API Overview - Devin Docs,6739,research\fetched_filtered_docs\084_Devin.txt
+Devin,https://docs.devin.ai/work-with-devin/mcp,Main discovery,Devin MCP servers and marketplace - Devin Docs,29572,research\fetched_filtered_docs\085_Devin.txt
+Devin,https://docs.devin.ai/work-with-devin/deepwiki-mcp,Main discovery,DeepWiki MCP - Devin Docs,4743,research\fetched_filtered_docs\086_Devin.txt
+Devin,https://docs.devin.ai/work-with-devin/devin-mcp,Main discovery,Devin MCP - Devin Docs,10956,research\fetched_filtered_docs\087_Devin.txt
+Devin,https://docs.devin.ai/product-guides/plugin-mcp-setups,Main discovery,Plugin MCP servers in Devin - Devin Docs,7861,research\fetched_filtered_docs\088_Devin.txt
+Discord,https://discord.com/developers/docs/intro,Main discovery,Discord Developer Platform - Documentation - Discord,2146,research\fetched_filtered_docs\089_Discord.txt
+Discord,https://discord.com/developers/docs,Main discovery,Discord Developer Platform - Documentation - Discord,2146,research\fetched_filtered_docs\090_Discord.txt
+Discord,https://www.discord.com/developers/docs,Main discovery,Discord Developer Platform - Documentation - Discord,2146,research\fetched_filtered_docs\091_Discord.txt
+Discord,https://discord.com/developers,Main discovery,Discord for Developers,9490,research\fetched_filtered_docs\092_Discord.txt
+Discord,https://discord.com/developers/social-sdk,Main discovery,Discord Social SDK,17305,research\fetched_filtered_docs\093_Discord.txt
+Ecwid,https://api-docs.ecwid.com/developers,Main discovery,Build with Ecwid apps | Ecwid Documentation,2955,research\fetched_filtered_docs\094_Ecwid.txt
+Ecwid,https://api-docs.ecwid.com/developers/docs,Main discovery,Build with Ecwid apps | Ecwid Documentation,2955,research\fetched_filtered_docs\095_Ecwid.txt
+Ecwid,https://api-docs.ecwid.com/developer,Main discovery,Build with Ecwid apps | Ecwid Documentation,2955,research\fetched_filtered_docs\096_Ecwid.txt
+Ecwid,https://docs.ecwid.com/build-apps/contact-ecwid-api-support-team,Main discovery,Contact Ecwid API support team | Ecwid Documentation,2784,research\fetched_filtered_docs\097_Ecwid.txt
+Ecwid,https://api-docs.ecwid.com/api-reference,Main discovery,Build with Ecwid apps | Ecwid Documentation,2955,research\fetched_filtered_docs\098_Ecwid.txt
+Fanbasis,https://www.fanbasis.com/developers/docs,Main discovery,Commas | Where you make money on the internet,6592,research\fetched_filtered_docs\099_Fanbasis.txt
+Fanbasis,https://www.fanbasis.com/developers,Main discovery,Commas | Where you make money on the internet,6592,research\fetched_filtered_docs\100_Fanbasis.txt
+Fanbasis,https://www.fanbasis.com/docs/api,Main discovery,Commas | Where you make money on the internet,6592,research\fetched_filtered_docs\101_Fanbasis.txt
+Fanbasis,https://www.fanbasis.com/docs,Main discovery,Commas | Where you make money on the internet,6592,research\fetched_filtered_docs\102_Fanbasis.txt
+Fanbasis,https://www.fanbasis.com/developer,Main discovery,Commas | Where you make money on the internet,6592,research\fetched_filtered_docs\103_Fanbasis.txt
+Fathom,https://developers.fathom.ai/,Main discovery,Introduction - Fathom API,1119,research\fetched_filtered_docs\104_Fathom.txt
+Firecrawl,https://docs.firecrawl.dev/api-reference/introduction,Main discovery,Introduction - Firecrawl Docs,5771,research\fetched_filtered_docs\109_Firecrawl.txt
+Firecrawl,https://docs.firecrawl.dev,Main discovery,Introduction | Firecrawl,15312,research\fetched_filtered_docs\110_Firecrawl.txt
+Firecrawl,https://firecrawl.dev/blog/how-zapier-uses-firecrawl-to-power-chatbots,Main discovery,How Zapier Chatbots Learn from Public Websites and Help Centers,8071,research\fetched_filtered_docs\111_Firecrawl.txt
+Firecrawl,https://docs.firecrawl.dev/ai-onboarding,Main discovery,Build with AI | Firecrawl,22619,research\fetched_filtered_docs\112_Firecrawl.txt
+Firecrawl,https://firecrawl.dev/developer-index,Main discovery,Developer Index: Code & Docs Search API | Firecrawl,14491,research\fetched_filtered_docs\113_Firecrawl.txt
+Freshdesk,https://www.freshworks.com/freshdesk/omni/mcp/,Main discovery,Integrate AI & Automate Support with Freshdesk MCP,3199,research\fetched_filtered_docs\114_Freshdesk.txt
+Freshdesk,https://play.google.com/store/apps/developer?id=Freshworks+Inc,Main discovery,Android Apps by Freshworks Inc on Google Play,891,research\fetched_filtered_docs\115_Freshdesk.txt
+Freshdesk,https://apps.apple.com/us/developer/freshworks-technologies-private-limited/id849713309,Main discovery,âFRESHWORKS TECHNOLOGIES PRIVATE LIMITED - App Store,3289,research\fetched_filtered_docs\116_Freshdesk.txt
+Freshdesk,https://freshdesk.com/docs,Main discovery,Omnichannel Support and Chat Software | Freshdesk Omni | Freshworks,4274,research\fetched_filtered_docs\117_Freshdesk.txt
+Front,https://front.com/product/integrations-api,Main discovery,Customer Service Software Integrations and API | Front,9889,research\fetched_filtered_docs\118_Front.txt
+Front,https://dev.frontapp.com/docs/welcome,Main discovery,Welcome,10463,research\fetched_filtered_docs\119_Front.txt
+Front,https://www.front.com/product/integrations-api,Main discovery,Customer Service Software Integrations and API | Front,9889,research\fetched_filtered_docs\120_Front.txt
+Front,https://front.com/api,Main discovery,Customer Service Software Integrations and API | Front,9889,research\fetched_filtered_docs\121_Front.txt
+Front,https://www.front.com/api,Main discovery,Customer Service Software Integrations and API | Front,9889,research\fetched_filtered_docs\122_Front.txt
+GitHub,https://docs.github.com/developers,Main discovery,GitHub Apps documentation - GitHub Docs,4834,research\fetched_filtered_docs\123_GitHub.txt
+GitHub,https://docs.github.com/en,Main discovery,GitHub Docs,1539,research\fetched_filtered_docs\124_GitHub.txt
+GitHub,https://docs.github.com/en/rest,Main discovery,GitHub REST API documentation - GitHub Docs,5843,research\fetched_filtered_docs\125_GitHub.txt
+GitHub,https://docs.github.com/en/graphql,Main discovery,GitHub GraphQL API documentation - GitHub Docs,2977,research\fetched_filtered_docs\126_GitHub.txt
+GitHub,https://docs.github.com/en/contributing,Main discovery,Contributing to GitHub Docs documentation - GitHub Docs,3502,research\fetched_filtered_docs\127_GitHub.txt
+Gladly,https://gladly.com/developers,Main discovery,Customer service integrations | Gladly,4519,research\fetched_filtered_docs\128_Gladly.txt
+Gladly,https://www.gladly.com/developers,Main discovery,Customer service integrations | Gladly,4519,research\fetched_filtered_docs\129_Gladly.txt
+Gladly,https://help.gladly.com/implementation/docs/implementation-packages,Main discovery,Implementation Packages,2585,research\fetched_filtered_docs\130_Gladly.txt
+Gladly,https://developer.gladly.com/,Main discovery,Main Home - Gladly Developer,1380,research\fetched_filtered_docs\131_Gladly.txt
+Gladly,https://gladly.com/docs,Main discovery,Main Home - Gladly Developer,1380,research\fetched_filtered_docs\132_Gladly.txt
+GoHighLevel,https://highlevel.stoplight.io/docs/api,Main discovery,,0,research\fetched_filtered_docs\133_GoHighLevel.txt
+Google Ads,https://developers.google.com/docs/api,Main discovery,Google Docs API overview  |  Google for Developers,6258,research\fetched_filtered_docs\134_Google_Ads.txt
+Google Ads,https://developers.google.com/docs,Main discovery,Google Docs  |  Google for Developers,5437,research\fetched_filtered_docs\135_Google_Ads.txt
+Google Ads,https://developers.google.com/community,Main discovery,Community and Events | Google for Developers,2183,research\fetched_filtered_docs\136_Google_Ads.txt
+Google Ads,https://developers.google.com/solutions/catalog,Main discovery,Gemini-powered solutions | Google for Developers,4710,research\fetched_filtered_docs\137_Google_Ads.txt
+Google Ads,https://developers.googleblog.com/,Main discovery,"Home
+            
+            
+            - Google Developers Blog",10652,research\fetched_filtered_docs\138_Google_Ads.txt
+Gorgias,https://developers.gorgias.com/,Main discovery,Gorgias Developers,1058,research\fetched_filtered_docs\139_Gorgias.txt
+Gorgias,https://docs.gorgias.com/en-US,Main discovery,Gorgias Help Center,814,research\fetched_filtered_docs\140_Gorgias.txt
+Gorgias,https://docs.gorgias.com/,Main discovery,Gorgias Help Center,814,research\fetched_filtered_docs\141_Gorgias.txt
+Gumroad,https://gumroad.com/developers,Main discovery,Sanjay Yadav,12,research\fetched_filtered_docs\142_Gumroad.txt
+Gumroad,https://www.gumroad.com/developers,Main discovery,Sanjay Yadav,12,research\fetched_filtered_docs\143_Gumroad.txt
+Gumroad,https://gumroad.com/mcp,Main discovery,Gumroad MCP | Sell digital products from your AI assistant,3733,research\fetched_filtered_docs\144_Gumroad.txt
+Gumroad,https://www.gumroad.com/mcp,Main discovery,Gumroad MCP | Sell digital products from your AI assistant,3733,research\fetched_filtered_docs\145_Gumroad.txt
+Gumroad,https://gumroad.com/docs,Main discovery,dgcs,4,research\fetched_filtered_docs\146_Gumroad.txt
+Harvest,https://help.getharvest.com/api-v2,Main discovery,Harvest API V2 Documentation,2209,research\fetched_filtered_docs\147_Harvest.txt
+Harvest,https://help.getharvest.com/api,Main discovery,,0,research\fetched_filtered_docs\148_Harvest.txt
+Help Scout,https://docs.helpscout.com/,Main discovery,Help Scout Support,3282,research\fetched_filtered_docs\149_Help_Scout.txt
+Help Scout,https://developer.helpscout.com/,Main discovery,"Help Scout Developers - API Documentation
+      
+      | Help Scout Developers",1256,research\fetched_filtered_docs\150_Help_Scout.txt
+Help Scout,https://helpscout.com/docs,Main discovery,Simple Help Desk Knowledge Base Software by Help Scout,5715,research\fetched_filtered_docs\151_Help_Scout.txt
+Help Scout,https://www.helpscout.com/docs,Main discovery,Simple Help Desk Knowledge Base Software by Help Scout,5715,research\fetched_filtered_docs\152_Help_Scout.txt
+Higgsfield,https://higgsfield.ai/mcp,Main discovery,Higgsfield MCP | AI Image & Video Generation for Any Agent,19293,research\fetched_filtered_docs\153_Higgsfield.txt
+Higgsfield,https://higgsfield.ai/mcp?tab=claude,Main discovery,Higgsfield MCP | AI Image & Video Generation for Any Agent,19293,research\fetched_filtered_docs\154_Higgsfield.txt
+Higgsfield,https://higgsfield.ai/mcp?tab=claude#workflows,Main discovery,Higgsfield MCP | AI Image & Video Generation for Any Agent,19293,research\fetched_filtered_docs\155_Higgsfield.txt
+Higgsfield,https://higgsfield.ai/higgsfield-api,Main discovery,Open Higgsfield | Generative Video & Image Models via API,30058,research\fetched_filtered_docs\156_Higgsfield.txt
+Higgsfield,https://www.higgsfield.ai/mcp,Main discovery,Higgsfield MCP | AI Image & Video Generation for Any Agent,19293,research\fetched_filtered_docs\157_Higgsfield.txt
+HubSpot,https://developers.hubspot.com,Main discovery,HubSpot Developers | Create tomorrow's solutions today on HubSpot's Developer Platform.,4724,research\fetched_filtered_docs\158_HubSpot.txt
+Intercom,https://developers.intercom.com/,Main discovery,Intercom Developers | Intercom and Fin Developer Platform,2236,research\fetched_filtered_docs\159_Intercom.txt
+Intercom,https://intercom.com/developers,Main discovery,Intercom Developers | Intercom and Fin Developer Platform,2236,research\fetched_filtered_docs\160_Intercom.txt
+Intercom,https://www.intercom.com/developers,Main discovery,Intercom Developers | Intercom and Fin Developer Platform,2236,research\fetched_filtered_docs\161_Intercom.txt
+Intercom,https://intercom.com/docs,Main discovery,Intercom Developers | Intercom and Fin Developer Platform,2236,research\fetched_filtered_docs\162_Intercom.txt
+Intercom,https://intercom.com/api,Main discovery,Intercom Developers | Intercom and Fin Developer Platform,2236,research\fetched_filtered_docs\163_Intercom.txt
+iPayX,https://ipayx.ai/developers/docs,Main discovery,iPayX Protocol — FINTRAC-registered FX forensic audit layer,59,research\fetched_filtered_docs\164_iPayX.txt
+iPayX,https://www.ipayx.ai/developers/docs,Main discovery,iPayX Protocol — FINTRAC-registered FX forensic audit layer,59,research\fetched_filtered_docs\165_iPayX.txt
+iPayX,https://ipayx.ai/developers,Main discovery,iPayX Protocol — FINTRAC-registered FX forensic audit layer,59,research\fetched_filtered_docs\166_iPayX.txt
+iPayX,https://ipayx.ai/docs/api,Main discovery,iPayX Protocol — FINTRAC-registered FX forensic audit layer,59,research\fetched_filtered_docs\167_iPayX.txt
+iPayX,https://www.ipayx.ai/developers,Main discovery,iPayX Protocol — FINTRAC-registered FX forensic audit layer,59,research\fetched_filtered_docs\168_iPayX.txt
+Jira,https://developer.atlassian.com/docs/api,Main discovery,Cloud developer documentation - Atlassian Developer,3198,research\fetched_filtered_docs\169_Jira.txt
+Jira,https://developer.atlassian.com/docs,Main discovery,Cloud developer documentation - Atlassian Developer,3198,research\fetched_filtered_docs\170_Jira.txt
+Jira,https://developer.atlassian.com/,Main discovery,,391,research\fetched_filtered_docs\171_Jira.txt
+Jira,https://developer.atlassian.com/support,Main discovery,Developer and marketplace support,591,research\fetched_filtered_docs\172_Jira.txt
+Jira,https://status.developer.atlassian.com,Main discovery,Atlassian Developer Status,9880,research\fetched_filtered_docs\173_Jira.txt
+Klaviyo,https://developers.klaviyo.com/en/docs/klaviyo_mcp_server,Main discovery,Klaviyo MCP server | Klaviyo Developers,7609,research\fetched_filtered_docs\174_Klaviyo.txt
+Klaviyo,https://developers.klaviyo.com/en/docs/connect_to_the_klaviyo_mcp_server,Main discovery,Connect to the MCP server | Klaviyo Developers,22629,research\fetched_filtered_docs\175_Klaviyo.txt
+Klaviyo,https://developers.klaviyo.com/en/docs,Main discovery,Developer guides | Klaviyo Developers,9406,research\fetched_filtered_docs\176_Klaviyo.txt
+Klaviyo,https://developers.klaviyo.com/en/docs/changelog_,Main discovery,Changelog | Klaviyo Developers,79904,research\fetched_filtered_docs\177_Klaviyo.txt
+Klaviyo,https://developers.klaviyo.com/en/docs/agent_setup,Main discovery,Set up your AI agent | Klaviyo Developers,12211,research\fetched_filtered_docs\178_Klaviyo.txt
+Lark,https://open.larksuite.com/developers,Main discovery,,39,research\fetched_filtered_docs\179_Lark.txt
+Lark,https://open.larksuite.com/docs/api,Main discovery,,39,research\fetched_filtered_docs\180_Lark.txt
+Lark,https://open.larksuite.com/docs,Main discovery,,39,research\fetched_filtered_docs\181_Lark.txt
+Lark,https://open.larksuite.com/developer,Main discovery,,39,research\fetched_filtered_docs\182_Lark.txt
+Lark,https://open.larksuite.com/api,Main discovery,,39,research\fetched_filtered_docs\183_Lark.txt
+Linear,https://developers.linear.app/docs/api,Main discovery,Linear Developers,1601,research\fetched_filtered_docs\184_Linear.txt
+Linear,https://developers.linear.app/docs,Main discovery,Linear Developers,1601,research\fetched_filtered_docs\185_Linear.txt
+Linear,https://developers.linear.app/api,Main discovery,Linear Developers,1601,research\fetched_filtered_docs\186_Linear.txt
+Linear,https://developers.linear.app/developers/docs,Main discovery,Linear Developers,1601,research\fetched_filtered_docs\187_Linear.txt
+Linear,https://developers.linear.app/developers,Main discovery,Linear Developers,1601,research\fetched_filtered_docs\188_Linear.txt
+LinkedIn Ads,https://learn.microsoft.com/docs,Main discovery,Technical documentation | Microsoft Learn,2759,research\fetched_filtered_docs\189_LinkedIn_Ads.txt
+LinkedIn Ads,https://learn.microsoft.com/training/support/mcp,Main discovery,Microsoft Learn MCP Server overview | Microsoft Learn,3410,research\fetched_filtered_docs\190_LinkedIn_Ads.txt
+LinkedIn Ads,https://www.learn.microsoft.com/docs,Main discovery,Technical documentation | Microsoft Learn,2759,research\fetched_filtered_docs\191_LinkedIn_Ads.txt
+LinkedIn Ads,https://www.learn.microsoft.com/training/support/mcp,Main discovery,Microsoft Learn MCP Server overview | Microsoft Learn,3410,research\fetched_filtered_docs\192_LinkedIn_Ads.txt
+LinkedIn Ads,https://learn.microsoft.com/developer,Main discovery,Microsoft Developer,11247,research\fetched_filtered_docs\193_LinkedIn_Ads.txt
+LiveAgent,https://support.liveagent.com/840770-Complete-API-reference,Main discovery,Complete API reference,130201,research\fetched_filtered_docs\194_LiveAgent.txt
+Magento,https://developer.adobe.com/analytics-apis/docs/2.0/,Main discovery,Adobe Analytics 2.0 APIs,1568,research\fetched_filtered_docs\195_Magento.txt
+Magento,https://developer.adobe.com/apis,Main discovery,Start building today,144,research\fetched_filtered_docs\196_Magento.txt
+Magento,https://developer.adobe.com/firefly-services/docs/guides/,Main discovery,Documentation - Adobe Firefly Services,2045,research\fetched_filtered_docs\197_Magento.txt
+Magento,https://developer.adobe.com/experience-platform-apis/,Main discovery,Adobe Experience Platform APIs,4647,research\fetched_filtered_docs\198_Magento.txt
+Magento,https://blog.developer.adobe.com/en/publish/2026/06/new-community-resource-hub-for-adobe-express-and-creative-cloud-developers,Main discovery,New Community Resource Hub for Adobe Express and Creative Cloud Developers,2007,research\fetched_filtered_docs\199_Magento.txt
+Mailchimp,https://mailchimp.com/developer/marketing/docs/fundamentals/,Main discovery,API structure | Mailchimp | Developer,2432,research\fetched_filtered_docs\200_Mailchimp.txt
+Mailchimp,https://mailchimp.com/developer/marketing/api/,Main discovery,List API root resources | Mailchimp | Developer,11550,research\fetched_filtered_docs\201_Mailchimp.txt
+Mailchimp,https://mailchimp.com/integrations/zapier/,Main discovery,Connect Mailchimp to more apps using Zapier | Mailchimp,8279,research\fetched_filtered_docs\202_Mailchimp.txt
+Mailchimp,https://mailchimp.com/integrations/?categories=Developer+Tools,Main discovery,Mailchimp Tools & Apps Integration Directory | Mailchimp,5548,research\fetched_filtered_docs\203_Mailchimp.txt
+Mailchimp,https://mailchimp.com/developer/marketing/guides/quick-start/,Main discovery,Send your first API request | Mailchimp | Developer,3274,research\fetched_filtered_docs\204_Mailchimp.txt
+Mermaid CLI,https://github.com/developers,Main discovery,Developers · GitHub,2324,research\fetched_filtered_docs\205_Mermaid_CLI.txt
+Mermaid CLI,https://www.github.com/developers,Main discovery,Developers · GitHub,2324,research\fetched_filtered_docs\206_Mermaid_CLI.txt
+Mermaid CLI,https://docs.github.com/en,Main discovery,GitHub Docs,1539,research\fetched_filtered_docs\207_Mermaid_CLI.txt
+Mermaid CLI,https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-copilot-overview,Main discovery,Customize Copilot for your project - GitHub Docs,17367,research\fetched_filtered_docs\208_Mermaid_CLI.txt
+Mermaid CLI,https://github.com/routup/docs-theme/pull/8,Main discovery,build(deps): bump tada5hi/monoship from 2.3.0 to 2.4.0 by dependabot[bot] · Pull Request #8 · routup/docs-theme · GitHub,9179,research\fetched_filtered_docs\209_Mermaid_CLI.txt
+Meta Ads,https://developers.facebook.com/docs/,Main discovery,"Meta Developer Documentation | Meta APIs, SDKs & Guides",1836,research\fetched_filtered_docs\210_Meta_Ads.txt
+Meta Ads,https://developers.facebook.com/social-technologies/threads-api/,Main discovery,Threads | Social technologies developer center,1709,research\fetched_filtered_docs\211_Meta_Ads.txt
+Meta Ads,https://developers.facebook.com/blog/post/2026/09/15/whatsapp-business-messaging-mcp-ai-agent/,Main discovery,Announcing WhatsApp Business Tools MCP: Set up and manage WhatsApp business from your AI agent,3717,research\fetched_filtered_docs\212_Meta_Ads.txt
+Meta Ads,https://developers.facebook.com/tools/,Main discovery,Developer Tools - Meta for Developers,1074,research\fetched_filtered_docs\213_Meta_Ads.txt
+Meta Ads,https://developers.facebook.com/success-stories/Universal-Studios/,Main discovery,Universal Pictures  - Messenger API for Instagram Success Story | Meta for Developers,9194,research\fetched_filtered_docs\214_Meta_Ads.txt
+MongoDB Atlas,https://mongodb.com/docs/api,Main discovery,MongoDB REST APIs,7843,research\fetched_filtered_docs\215_MongoDB_Atlas.txt
+MongoDB Atlas,https://www.mongodb.com/docs/api,Main discovery,MongoDB REST APIs,7843,research\fetched_filtered_docs\216_MongoDB_Atlas.txt
+MongoDB Atlas,https://www.mongodb.com/docs/,Main discovery,Welcome to the MongoDB Docs - MongoDB Documentation - MongoDB Docs,8244,research\fetched_filtered_docs\217_MongoDB_Atlas.txt
+MongoDB Atlas,https://www.mongodb.com/docs/atlas/architecture/current/solutions-library/,Main discovery,Solutions Library - Atlas Architecture Center - MongoDB Docs,20590,research\fetched_filtered_docs\218_MongoDB_Atlas.txt
+MongoDB Atlas,https://www.mongodb.com/docs/atlas/atlas-vector-search/vector-search-overview/,Main discovery,MongoDB Vector Search Overview - MongoDB Vector Search - MongoDB Docs,17667,research\fetched_filtered_docs\219_MongoDB_Atlas.txt
+MrScraper,https://docs.mrscraper.com/docs/getting-started/scraper-api,Main discovery,Scraper API | MrScraper Documentation,9292,research\fetched_filtered_docs\220_MrScraper.txt
+MrScraper,https://docs.mrscraper.com/docs/getting-started/api-token,Main discovery,Token Plan | MrScraper Documentation,7507,research\fetched_filtered_docs\221_MrScraper.txt
+MrScraper,https://docs.mrscraper.com/docs/getting-started/mcp-server,Main discovery,MCP Server | MrScraper Documentation,32080,research\fetched_filtered_docs\222_MrScraper.txt
+MrScraper,https://docs.mrscraper.com/docs/features/activating-api,Main discovery,Workflow API Access | MrScraper Documentation,5879,research\fetched_filtered_docs\223_MrScraper.txt
+MrScraper,https://docs.mrscraper.com/docs/integrations/zapier,Main discovery,Zapier | MrScraper Documentation,7903,research\fetched_filtered_docs\224_MrScraper.txt
+Neo4j,https://neo4j.com/developer/genai-ecosystem/model-context-protocol-mcp/,Main discovery,Model Context Protocol (MCP) Integrations for the Neo4j Graph Database - Developer Guides,19659,research\fetched_filtered_docs\225_Neo4j.txt
+Neo4j,https://www.neo4j.com/developer/genai-ecosystem/model-context-protocol-mcp/,Main discovery,Model Context Protocol (MCP) Integrations for the Neo4j Graph Database - Developer Guides,19659,research\fetched_filtered_docs\226_Neo4j.txt
+Neo4j,https://neo4j.com/developer/,Main discovery,Developer center,14066,research\fetched_filtered_docs\227_Neo4j.txt
+Neo4j,https://neo4j.com/blog/developer/,Main discovery,Developer Archives - Neo4j Graph Intelligence Platform,9078,research\fetched_filtered_docs\228_Neo4j.txt
+Neo4j,https://neo4j.com/docs/,Main discovery,Neo4j documentation - Neo4j Documentation,5712,research\fetched_filtered_docs\229_Neo4j.txt
+Netlify,https://developers.netlify.com/sdk,Main discovery,SDK | Netlify Developers,1355,research\fetched_filtered_docs\230_Netlify.txt
+Netlify,https://docs.netlify.com/build/frameworks/frameworks-api,Main discovery,Frameworks API | Netlify Docs,26844,research\fetched_filtered_docs\231_Netlify.txt
+Netlify,https://docs.netlify.com/build/data-and-storage/netlify-database/api,Main discovery,API reference | Netlify Docs,14065,research\fetched_filtered_docs\232_Netlify.txt
+Netlify,https://docs.netlify.com/build/server/api,Main discovery,API reference | Netlify Docs,21248,research\fetched_filtered_docs\233_Netlify.txt
+Netlify,https://docs.netlify.com/build/caching/cache-api,Main discovery,Cache API | Netlify Docs,31524,research\fetched_filtered_docs\234_Netlify.txt
+NotebookLM,https://cloud.google.com/blog/topics/developers-practitioners/how-to-fix-your-teams-api-keys,Main discovery,How to fix your team’s API keys | Google Cloud Blog,16220,research\fetched_filtered_docs\235_NotebookLM.txt
+NotebookLM,https://cloud.google.com/blog/topics/developers-practitioners/data-agent-kit-is-now-ga-bring-google-data-cloud-to-any-coding-agent,Main discovery,Data Agent Kit is now GA: Bring Google Data Cloud to any coding agent | Google Cloud Blog,11497,research\fetched_filtered_docs\236_NotebookLM.txt
+NotebookLM,https://cloud.google.com/blog/topics/developers-practitioners/introducing-the-google-cloud-developer-plugin-for-ai-coding-agents,Main discovery,Introducing the Google Cloud Developer Plugin for AI Coding Agents | Google Cloud Blog,9453,research\fetched_filtered_docs\237_NotebookLM.txt
+NotebookLM,https://developers.google.com/program/gear/?utm_source=web&utm_medium=cgc&utm_campaign=FY26-Q2-GLOBAL-GOO38926-onlineevent-er-gear-135947-web-AgentPlatform-cgchomepage&utm_content=Next26&utm_term=-,Main discovery,GEAR | Google Developer Program  |  Google for Developers,19101,research\fetched_filtered_docs\238_NotebookLM.txt
+NotebookLM,https://cloud.google.com/api-gateway/docs,Main discovery,API Gateway documentation  |  Google Cloud Documentation,13598,research\fetched_filtered_docs\239_NotebookLM.txt
+Notion,https://developers.notion.com/guides/notion-api/quick-start,Main discovery,Notion API quickstart,7578,research\fetched_filtered_docs\240_Notion.txt
+Notion,https://developers.notion.com/guides/mcp/overview,Main discovery,Connect AI assistants to Notion with MCP,3915,research\fetched_filtered_docs\241_Notion.txt
+Notion,https://developers.notion.com/guides/mcp/notion-skills,Main discovery,Create and share Notion Skills across AI assistants,4037,research\fetched_filtered_docs\242_Notion.txt
+Notion,https://developers.notion.com/guides/mcp/enterprise-managed-authorization,Main discovery,Enterprise-managed authorization for Notion MCP,15212,research\fetched_filtered_docs\243_Notion.txt
+Notion,https://developers.notion.com/guides/mcp/mcp-security-best-practices,Main discovery,Secure AI assistant connections to Notion MCP,3207,research\fetched_filtered_docs\244_Notion.txt
+Pinterest,https://developers.pinterest.com/docs/api,Main discovery,Pinterest Developers,115,research\fetched_filtered_docs\245_Pinterest.txt
+Pinterest,https://developers.pinterest.com/about-pinterest-mcp/,Main discovery,Pinterest Developers,3256,research\fetched_filtered_docs\246_Pinterest.txt
+Pinterest,https://community.pinterest.biz/t5/developer-corner/gh-p/developers-api,Main discovery,Developers - Pinterest Business Community,4571,research\fetched_filtered_docs\247_Pinterest.txt
+Pinterest,https://developers.pinterest.com/docs,Main discovery,Pinterest Developers,117,research\fetched_filtered_docs\248_Pinterest.txt
+Pinterest,https://developers.pinterest.com/api,Main discovery,Pinterest Developers,1676,research\fetched_filtered_docs\249_Pinterest.txt
+Pipedrive,https://developers.pipedrive.com,Main discovery,Pipedrive Developers Corner | Pipedrive API sandbox,2564,research\fetched_filtered_docs\250_Pipedrive.txt
+Pipedrive,https://www.pipedrive.com/en/features/mcp-server,Main discovery,Pipedrive MCP Server | Connect Claude & ChatGPT to Your CRM | Pipedrive,7662,research\fetched_filtered_docs\251_Pipedrive.txt
+Pipedrive,https://pipedrive.com/api,Main discovery,Pipedrive Developers Corner | Pipedrive API sandbox,2564,research\fetched_filtered_docs\252_Pipedrive.txt
+Pipedrive,https://www.pipedrive.com/api,Main discovery,Pipedrive Developers Corner | Pipedrive API sandbox,2564,research\fetched_filtered_docs\253_Pipedrive.txt
+Plaid,https://plaid.com/docs/api/libraries/,Main discovery,API - Libraries | Plaid Docs,3728,research\fetched_filtered_docs\254_Plaid.txt
+Plaid,https://www.plaid.com/docs/api/libraries/,Main discovery,API - Libraries | Plaid Docs,3728,research\fetched_filtered_docs\255_Plaid.txt
+Plaid,https://plaid.com/docs/api,Main discovery,API - Overview | Plaid Docs,6301,research\fetched_filtered_docs\256_Plaid.txt
+Plaid,https://www.plaid.com/docs/api,Main discovery,API - Overview | Plaid Docs,6301,research\fetched_filtered_docs\257_Plaid.txt
+Plaid,https://plaid.com/docs,Main discovery,Home | Plaid Docs,5445,research\fetched_filtered_docs\258_Plaid.txt
+Plain,https://www.plain.com/docs/product/platform/insights#insights,Main discovery,Insights - Plain Docs,3787,research\fetched_filtered_docs\259_Plain.txt
+Plain,https://www.plain.com/docs/product/agents/bring-your-own-agent,Main discovery,Bring your own agent - Plain Docs,4496,research\fetched_filtered_docs\260_Plain.txt
+Plain,https://www.plain.com/docs/product/security,Main discovery,Security at Plain - Plain Docs,5115,research\fetched_filtered_docs\261_Plain.txt
+Plain,https://www.plain.com/docs/product/integrations/crm,Main discovery,CRM - Plain Docs,2311,research\fetched_filtered_docs\262_Plain.txt
+Plain,https://www.plain.com/docs/product/channels/chat,Main discovery,Chat - Plain Docs,3907,research\fetched_filtered_docs\263_Plain.txt
+Podio,https://podio.com/developers/docs,Main discovery,Login | Podio,2105,research\fetched_filtered_docs\264_Podio.txt
+Podio,https://www.podio.com/developers/docs,Main discovery,Login | Podio,2105,research\fetched_filtered_docs\265_Podio.txt
+Podio,https://podio.com/developers,Main discovery,Login | Podio,2105,research\fetched_filtered_docs\266_Podio.txt
+Podio,https://podio.com/docs/api,Main discovery,Login | Podio,2105,research\fetched_filtered_docs\267_Podio.txt
+Podio,https://www.podio.com/developers,Main discovery,Login | Podio,2105,research\fetched_filtered_docs\268_Podio.txt
+Pumble,https://pumble.com/mcp,Main discovery,Connect AI agents with the Pumble MCP,4738,research\fetched_filtered_docs\269_Pumble.txt
+Pumble,https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/,Main discovery,Pumble API Overview - Pumble Help,4502,research\fetched_filtered_docs\270_Pumble.txt
+Pylon,https://docs.usepylon.com/pylon-docs/developer/api/api-reference,Main discovery,API reference | Pylon,2462,research\fetched_filtered_docs\271_Pylon.txt
+Pylon,https://docs.usepylon.com/pylon-docs/,Main discovery,Introduction | Pylon,2707,research\fetched_filtered_docs\272_Pylon.txt
+Pylon,https://usepylon.com/integrations/mcp,Main discovery,"Pylon MCP server: connect ChatGPT, Claude, and Cursor",11086,research\fetched_filtered_docs\273_Pylon.txt
+Pylon,https://www.usepylon.com/integrations/mcp,Main discovery,"Pylon MCP server: connect ChatGPT, Claude, and Cursor",11086,research\fetched_filtered_docs\274_Pylon.txt
+Ramp,https://docs.ramp.com/developers,Main discovery,Ramp API Documentation,865,research\fetched_filtered_docs\275_Ramp.txt
+Ramp,https://docs.ramp.com/developers/docs,Main discovery,Ramp API Documentation,865,research\fetched_filtered_docs\276_Ramp.txt
+Ramp,https://docs.ramp.com/developer,Main discovery,Ramp API Documentation,865,research\fetched_filtered_docs\277_Ramp.txt
+Ramp,https://docs.ramp.com/api,Main discovery,Ramp API Documentation,865,research\fetched_filtered_docs\278_Ramp.txt
+Ramp,https://docs.ramp.com/docs,Main discovery,Ramp API Documentation,865,research\fetched_filtered_docs\279_Ramp.txt
+Reducto,https://reducto.ai/developers,Main discovery,Developers | Reducto â The Agentic Document Platform API,5424,research\fetched_filtered_docs\280_Reducto.txt
+Reducto,https://www.reducto.ai/developers,Main discovery,Developers | Reducto â The Agentic Document Platform API,5424,research\fetched_filtered_docs\281_Reducto.txt
+Reducto,https://reducto.ai/docs/api,Main discovery,Parse | Reducto Documentation,26518,research\fetched_filtered_docs\282_Reducto.txt
+Reducto,https://www.reducto.ai/docs/api,Main discovery,Parse | Reducto Documentation,26518,research\fetched_filtered_docs\283_Reducto.txt
+Reducto,https://docs.reducto.ai/security/policies,Main discovery,Data policies & compliance | Reducto Documentation,1599,research\fetched_filtered_docs\284_Reducto.txt
+Salesforce,https://salesforce.com/docs,Main discovery,Salesforce Help,62,research\fetched_filtered_docs\287_Salesforce.txt
+Salesforce,https://www.salesforce.com/docs,Main discovery,Salesforce Help,62,research\fetched_filtered_docs\288_Salesforce.txt
+SE Ranking,https://seranking.com/api-pricing.html,Main discovery,"API Pricing: Credits, Wallet & Annual Plans | SE Ranking",9943,research\fetched_filtered_docs\289_SE_Ranking.txt
+SE Ranking,https://seranking.com/api.html,Main discovery,SEO API by SE Ranking: SEO & AEO Data at Scale,21435,research\fetched_filtered_docs\290_SE_Ranking.txt
+SE Ranking,https://seranking.com/keyword-research-api.html,Main discovery,"Keyword Research API: Search Volume, Difficulty & Keyword Data via API",12695,research\fetched_filtered_docs\291_SE_Ranking.txt
+SE Ranking,https://seranking.com/backlinks-api.html,Main discovery,Backlinks API – Retrieve & Monitor SEO Backlink Data,13289,research\fetched_filtered_docs\292_SE_Ranking.txt
+SE Ranking,https://seranking.com/domain-analysis-api.html,Main discovery,Domain Analysis API – SEO & PPC Website Data,13706,research\fetched_filtered_docs\293_SE_Ranking.txt
+SendGrid,https://www.twilio.com/docs/sendgrid/for-developers/sending-email/getting-started-smtp,Main discovery,How to send an Email with SMTP | SendGrid Docs | Twilio,11217,research\fetched_filtered_docs\294_SendGrid.txt
+SendGrid,https://sendgrid.com/developers/docs,Main discovery,SendGrid,8,research\fetched_filtered_docs\295_SendGrid.txt
+SendGrid,https://www.sendgrid.com/developers/docs,Main discovery,SendGrid,8,research\fetched_filtered_docs\296_SendGrid.txt
+SendGrid,https://www.twilio.com/en-us/developers,Main discovery,Developer Hub | Twilio,13990,research\fetched_filtered_docs\297_SendGrid.txt
+SendGrid,https://sendgrid.com/en-us/developers,Main discovery,SendGrid Email API and Email Marketing Campaigns | Twilio,9605,research\fetched_filtered_docs\298_SendGrid.txt
+Sentry,https://docs.sentry.io/api/,Main discovery,API Reference | Sentry Docs,2112,research\fetched_filtered_docs\299_Sentry.txt
+Sentry,https://docs.sentry.io/,Main discovery,Sentry Docs | Application Performance Monitoring & Error Tracking Software,2378,research\fetched_filtered_docs\300_Sentry.txt
+Sentry,https://docs.sentry.io/concepts/otlp/direct/claude-platform/,Main discovery,Claude Platform | Sentry Docs,4396,research\fetched_filtered_docs\301_Sentry.txt
+Sherlock,https://github.com/developers,Main discovery,Developers · GitHub,2324,research\fetched_filtered_docs\302_Sherlock.txt
+Sherlock,https://www.github.com/developers,Main discovery,Developers · GitHub,2324,research\fetched_filtered_docs\303_Sherlock.txt
+Sherlock,https://docs.github.com/en,Main discovery,GitHub Docs,1539,research\fetched_filtered_docs\304_Sherlock.txt
+Sherlock,https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-copilot-overview,Main discovery,Customize Copilot for your project - GitHub Docs,17367,research\fetched_filtered_docs\305_Sherlock.txt
+Sherlock,https://github.com/salmasalma1/mediapipe-sign-digits,Main discovery,GitHub - salmasalma1/mediapipe-sign-digits: Real-time sign-language digit recognition (0–9) with MediaPipe Tasks API hand landmarks and a Random Forest classifier. 98% test accuracy. CSC4230 Computer Vision. · GitHub,6875,research\fetched_filtered_docs\306_Sherlock.txt
+Shopify,https://shopify.dev/docs/api/ai-toolkit,Main discovery,Shopify AI Toolkit,12037,research\fetched_filtered_docs\307_Shopify.txt
+Shopify,https://shopify.dev/docs/api/shopify-cli/app,Main discovery,Shopify CLI App commands,3726,research\fetched_filtered_docs\308_Shopify.txt
+Shopify,https://shopify.dev/docs/api/shopify-cli/theme,Main discovery,Shopify CLI Theme commands,2275,research\fetched_filtered_docs\309_Shopify.txt
+Shopify,https://shopify.dev/docs/api/shopify-cli/hydrogen,Main discovery,Shopify CLI Hydrogen commands,4452,research\fetched_filtered_docs\310_Shopify.txt
+Shopify,https://www.shopify.dev/docs/api/ai-toolkit,Main discovery,Shopify AI Toolkit,12037,research\fetched_filtered_docs\311_Shopify.txt
+Slack,https://slack.com/developers,Main discovery,Build an app with a coding agent | Slack Developer Docs,37489,research\fetched_filtered_docs\312_Slack.txt
+Slack,https://www.slack.com/developers,Main discovery,Build an app with a coding agent | Slack Developer Docs,37489,research\fetched_filtered_docs\313_Slack.txt
+Slack,https://api.slack.com,Main discovery,Build an app with a coding agent | Slack Developer Docs,37489,research\fetched_filtered_docs\314_Slack.txt
+Slack,https://slack.com/intl/en-in/whats-new#093026_slack_mcp,Main discovery,What’s new | Slack,15837,research\fetched_filtered_docs\315_Slack.txt
+Slack,https://api.slack.com/?_gl=1*618lju*_gcl_au*MTg5ODY1ODY3LjE3MDE3MTQ3MTc.,Main discovery,Build an app with a coding agent | Slack Developer Docs,37489,research\fetched_filtered_docs\316_Slack.txt
+Smartsheet,https://developers.smartsheet.com/,Main discovery,Smartsheet Developers & API,1646,research\fetched_filtered_docs\317_Smartsheet.txt
+Smartsheet,https://smartsheet.com/developers,Main discovery,Smartsheet Developers & API,1646,research\fetched_filtered_docs\318_Smartsheet.txt
+Smartsheet,https://www.smartsheet.com/developers,Main discovery,Smartsheet Developers & API,1646,research\fetched_filtered_docs\319_Smartsheet.txt
+Smartsheet,https://smartsheet.com/content-center/best-practices/tips-tricks/api-getting-started,Main discovery,5 steps for getting started with the Smartsheet API | Smartsheet,10316,research\fetched_filtered_docs\320_Smartsheet.txt
+Smartsheet,https://www.smartsheet.com/content-center/best-practices/tips-tricks/api-getting-started,Main discovery,5 steps for getting started with the Smartsheet API | Smartsheet,10316,research\fetched_filtered_docs\321_Smartsheet.txt
+Snowflake,https://docs.snowflake.com/en/developer,Main discovery,Developer - Snowflake Documentation,12748,research\fetched_filtered_docs\322_Snowflake.txt
+Snowflake,https://docs.snowflake.com/en/developer-guide/native-apps/native-apps-about,Main discovery,About the Snowflake Native App Framework | Snowflake Documentation,13851,research\fetched_filtered_docs\323_Snowflake.txt
+Snowflake,https://docs.snowflake.com/en/developer-guide/snowpark/index,Main discovery,Snowpark API | Snowflake Documentation,7846,research\fetched_filtered_docs\324_Snowflake.txt
+Snowflake,https://docs.snowflake.com/en/developer-guide/snowflake-cli/index,Main discovery,Snowflake CLI | Snowflake Documentation,3970,research\fetched_filtered_docs\325_Snowflake.txt
+Snowflake,https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp,Main discovery,Snowflake-managed MCP server | Snowflake Documentation,68241,research\fetched_filtered_docs\326_Snowflake.txt
+Squarespace,https://developers.squarespace.com/commerce-apis,Main discovery,"Squarespace Developer Platform: APIs, Apps, and Docs",26572,research\fetched_filtered_docs\327_Squarespace.txt
+Squarespace,https://developers.squarespace.com/mcp/overview,Main discovery,"Squarespace Developer Platform: APIs, Apps, and Docs",3958,research\fetched_filtered_docs\328_Squarespace.txt
+Squarespace,https://developers.squarespace.com/commerce-apis/overview,Main discovery,"Squarespace Developer Platform: APIs, Apps, and Docs",2295,research\fetched_filtered_docs\329_Squarespace.txt
+Squarespace,https://developers.squarespace.com/reseller,Main discovery,"Squarespace Developer Platform: APIs, Apps, and Docs",15906,research\fetched_filtered_docs\330_Squarespace.txt
+Squarespace,https://developers.squarespace.com/reseller/products-and-pricing,Main discovery,"Squarespace Developer Platform: APIs, Apps, and Docs",5887,research\fetched_filtered_docs\331_Squarespace.txt
+Stripe,https://docs.stripe.com/api,Main discovery,Stripe API Reference,9373,research\fetched_filtered_docs\332_Stripe.txt
+Stripe,https://stripe.com/docs/api,Main discovery,Stripe API Reference,9373,research\fetched_filtered_docs\333_Stripe.txt
+Stripe,https://www.stripe.com/docs/api,Main discovery,Stripe API Reference,9373,research\fetched_filtered_docs\334_Stripe.txt
+Stripe,https://docs.stripe.com/development,Main discovery,Developer resources | Stripe Documentation,4143,research\fetched_filtered_docs\335_Stripe.txt
+Stripe,https://docs.stripe.com/no-code,Main discovery,No-code options for using Stripe | Stripe Documentation,2831,research\fetched_filtered_docs\336_Stripe.txt
+Supabase,https://supabase.com/docs/guides/api,Main discovery,Data REST API | Supabase Docs,3849,research\fetched_filtered_docs\337_Supabase.txt
+Supabase,https://supabase.com/solutions/developers,Main discovery,Supabase for Developers,8976,research\fetched_filtered_docs\338_Supabase.txt
+Supabase,https://supabase.com/solutions/postgres-developers,Main discovery,Supabase for Postgres Developers,9553,research\fetched_filtered_docs\339_Supabase.txt
+Supabase,https://www.supabase.com/solutions/developers,Main discovery,Supabase for Developers,8976,research\fetched_filtered_docs\340_Supabase.txt
+Supabase,https://www.supabase.com/solutions/postgres-developers,Main discovery,Supabase for Postgres Developers,9553,research\fetched_filtered_docs\341_Supabase.txt
+systeme.io,https://help.systeme.io/article/2323-how-to-create-a-public-api-key-on-systeme-io,Main discovery,How to use the systeme.io public API (Application Programming Interface) | systeme.io Help Center,9349,research\fetched_filtered_docs\342_systeme_io.txt
+Telegram,https://core.telegram.org/developers/docs,Main discovery,Page not found,381,research\fetched_filtered_docs\343_Telegram.txt
+Telegram,https://core.telegram.org/developers,Main discovery,Page not found,381,research\fetched_filtered_docs\344_Telegram.txt
+Telegram,https://core.telegram.org/docs/api,Main discovery,Page not found,381,research\fetched_filtered_docs\345_Telegram.txt
+Telegram,https://core.telegram.org/api,Main discovery,Telegram APIs,18864,research\fetched_filtered_docs\346_Telegram.txt
+Telegram,https://core.telegram.org#bot-api,Main discovery,Telegram APIs,18816,research\fetched_filtered_docs\347_Telegram.txt
+Threads,https://developers.facebook.com/docs/,Main discovery,"Meta Developer Documentation | Meta APIs, SDKs & Guides",1836,research\fetched_filtered_docs\348_Threads.txt
+Threads,https://developers.facebook.com/social-technologies/threads-api/,Main discovery,Threads | Social technologies developer center,1709,research\fetched_filtered_docs\349_Threads.txt
+Threads,https://developers.facebook.com/blog/post/2026/09/15/whatsapp-business-messaging-mcp-ai-agent/,Main discovery,Announcing WhatsApp Business Tools MCP: Set up and manage WhatsApp business from your AI agent,3717,research\fetched_filtered_docs\350_Threads.txt
+Threads,https://developers.facebook.com/tools/,Main discovery,Developer Tools - Meta for Developers,1074,research\fetched_filtered_docs\351_Threads.txt
+Threads,https://developers.facebook.com/success-stories/Universal-Studios/,Main discovery,Universal Pictures  - Messenger API for Instagram Success Story | Meta for Developers,9194,research\fetched_filtered_docs\352_Threads.txt
+Twenty,https://docs.twenty.com/developers/introduction,Main discovery,Build on Twenty - Twenty Documentation,3056,research\fetched_filtered_docs\353_Twenty.txt
+Twenty,https://twenty.com/developers,Main discovery,Build on Twenty - Twenty Documentation,3056,research\fetched_filtered_docs\354_Twenty.txt
+Twenty,https://www.twenty.com/developers,Main discovery,Build on Twenty - Twenty Documentation,3056,research\fetched_filtered_docs\355_Twenty.txt
+Twenty,https://docs.twenty.com/getting-started/introduction,Main discovery,Meet Twenty - Twenty Documentation,3525,research\fetched_filtered_docs\356_Twenty.txt
+Twilio,https://www.twilio.com/docs/sendgrid/for-developers/sending-email/getting-started-smtp,Main discovery,How to send an Email with SMTP | SendGrid Docs | Twilio,11217,research\fetched_filtered_docs\357_Twilio.txt
+Twilio,https://www.twilio.com/en-us/developers,Main discovery,Developer Hub | Twilio,13990,research\fetched_filtered_docs\358_Twilio.txt
+Twilio,https://twilio.com/en-us/developers,Main discovery,Developer Hub | Twilio,13990,research\fetched_filtered_docs\359_Twilio.txt
+Twilio,https://www.twilio.com/docs#developer-toolkit,Main discovery,"Docs: API Reference, Tutorials, and Integration | Twilio",9080,research\fetched_filtered_docs\360_Twilio.txt
+Twilio,https://www.twilio.com/docs/messaging/api,Main discovery,Messaging API Overview | Twilio,10337,research\fetched_filtered_docs\361_Twilio.txt
+Vercel,https://vercel.com/developers/docs,Main discovery,docs - Overview – Vercel,7518,research\fetched_filtered_docs\362_Vercel.txt
+Vercel,https://www.vercel.com/developers/docs,Main discovery,docs - Overview – Vercel,7518,research\fetched_filtered_docs\363_Vercel.txt
+Vercel,https://vercel.com/docs/frameworks/backend/fastapi,Main discovery,Deploy a FastAPI app on Vercel,16144,research\fetched_filtered_docs\364_Vercel.txt
+Vercel,https://vercel.com/docs/rest-api/sdk,Main discovery,Vercel SDK Reference,5058,research\fetched_filtered_docs\365_Vercel.txt
+Vercel,https://www.vercel.com/docs/frameworks/backend/fastapi,Main discovery,Deploy a FastAPI app on Vercel,16144,research\fetched_filtered_docs\366_Vercel.txt
+Vonage,https://developer.vonage.com/api/video,Main discovery,Vonage API Developer,512,research\fetched_filtered_docs\367_Vonage.txt
+Vonage,https://developer.vonage.com/voice/voice-api/getting-started?source=voice,Main discovery,Getting Started with Voice API | Vonage API Documentation,16520,research\fetched_filtered_docs\368_Vonage.txt
+Vonage,https://developer.vonage.com/voice/voice-api/code-snippets/making-calls/make-an-outbound-call-with-ncco?source=voice,Main discovery,Outbound Call with NCCO - API Code | Vonage API Documentation,8696,research\fetched_filtered_docs\369_Vonage.txt
+Vonage,https://developer.vonage.com/api/voice,Main discovery,Vonage API Developer,512,research\fetched_filtered_docs\370_Vonage.txt
+Vonage,https://developer.vonage.com/en/voice/voice-api/overview,Main discovery,Vonage Voice API for Developers | Vonage API Documentation,3107,research\fetched_filtered_docs\371_Vonage.txt
+Waterfall.io,https://docs.waterfall.io/v1/introduction,Main discovery,Waterfall API introduction - Waterfall.io API Documentation,6566,research\fetched_filtered_docs\372_Waterfall_io.txt
+WhatsApp Business,https://developers.facebook.com/docs/,Main discovery,"Meta Developer Documentation | Meta APIs, SDKs & Guides",1836,research\fetched_filtered_docs\374_WhatsApp_Business.txt
+WhatsApp Business,https://developers.facebook.com/social-technologies/threads-api/,Main discovery,Threads | Social technologies developer center,1709,research\fetched_filtered_docs\375_WhatsApp_Business.txt
+WhatsApp Business,https://developers.facebook.com/blog/post/2026/09/15/whatsapp-business-messaging-mcp-ai-agent/,Main discovery,Announcing WhatsApp Business Tools MCP: Set up and manage WhatsApp business from your AI agent,3717,research\fetched_filtered_docs\376_WhatsApp_Business.txt
+WhatsApp Business,https://developers.facebook.com/tools/,Main discovery,Developer Tools - Meta for Developers,1074,research\fetched_filtered_docs\377_WhatsApp_Business.txt
+WhatsApp Business,https://developers.facebook.com/success-stories/Universal-Studios/,Main discovery,Universal Pictures  - Messenger API for Instagram Success Story | Meta for Developers,9194,research\fetched_filtered_docs\378_WhatsApp_Business.txt
+WooCommerce,https://woocommerce.com/developers,Main discovery,WordPress Ecommerce Plugin - WooCommerce,6226,research\fetched_filtered_docs\379_WooCommerce.txt
+WooCommerce,https://www.woocommerce.com/developers,Main discovery,WordPress Ecommerce Plugin - WooCommerce,6226,research\fetched_filtered_docs\380_WooCommerce.txt
+WooCommerce,https://developer.woocommerce.com/,Main discovery,The WooCommerce Developer Blog,5292,research\fetched_filtered_docs\381_WooCommerce.txt
+WooCommerce,https://woocommerce.com/docs,Main discovery,WooCommerce Documentation - WooCommerce,4383,research\fetched_filtered_docs\382_WooCommerce.txt
+WooCommerce,https://woocommerce.com/api,Main discovery,,29205,research\fetched_filtered_docs\383_WooCommerce.txt
+Xero,https://developer.xero.com/documentation/guides/remote-mcp/overview/,Main discovery,Xero Developer Remote MCP â Xero Developer,44,research\fetched_filtered_docs\384_Xero.txt
+Xero,https://developer.xero.com/documentation/api/accounting/overview,Main discovery,Accounting API Overview â Xero Developer,42,research\fetched_filtered_docs\385_Xero.txt
+Xero,https://developer.xero.com/app/manage,Main discovery,Xero,4,research\fetched_filtered_docs\386_Xero.txt
+Xero,https://developer.xero.com/build-for-your-own-org,Main discovery,Build for your own organisation — Xero Developer,3118,research\fetched_filtered_docs\387_Xero.txt
+YouTube Transcript,https://transcriptapi.com/developers/docs,Main discovery,TranscriptAPI,13,research\fetched_filtered_docs\389_YouTube_Transcript.txt
+YouTube Transcript,https://www.transcriptapi.com/developers/docs,Main discovery,TranscriptAPI,13,research\fetched_filtered_docs\390_YouTube_Transcript.txt
+YouTube Transcript,https://transcriptapi.com/docs/mcp/chatgpt/,Main discovery,How to Connect YouTube to ChatGPT (Transcripts and Search) | TranscriptAPI.com,16178,research\fetched_filtered_docs\391_YouTube_Transcript.txt
+YouTube Transcript,https://transcriptapi.com/docs/mcp/claude/,Main discovery,Connect TranscriptAPI to Claude (Step-by-Step Guide 2026) | TranscriptAPI.com,12100,research\fetched_filtered_docs\392_YouTube_Transcript.txt
+YouTube Transcript,https://transcriptapi.com/docs/mcp/#get_youtube_transcript,Main discovery,MCP (Model Context Protocol) | TranscriptAPI.com,32056,research\fetched_filtered_docs\393_YouTube_Transcript.txt
+Zendesk,https://zendesk.com/in/developers/,Main discovery,Documentation Home | Zendesk Developer Docs,4388,research\fetched_filtered_docs\394_Zendesk.txt
+Zendesk,https://www.zendesk.com/developers/,Main discovery,Documentation Home | Zendesk Developer Docs,4388,research\fetched_filtered_docs\395_Zendesk.txt
+Zendesk,https://zendesk.com/developers,Main discovery,Documentation Home | Zendesk Developer Docs,4388,research\fetched_filtered_docs\396_Zendesk.txt
+Zendesk,https://zendesk.com/api,Main discovery,API Reference Home | Zendesk Developer Docs,3283,research\fetched_filtered_docs\397_Zendesk.txt
+Zendesk,https://www.zendesk.com/api,Main discovery,API Reference Home | Zendesk Developer Docs,3283,research\fetched_filtered_docs\398_Zendesk.txt
+Zoho Cliq,https://zoho.com/developer,Main discovery,Transform your ideas into solutions | Zoho Developer,3901,research\fetched_filtered_docs\399_Zoho_Cliq.txt
+Zoho Cliq,https://www.zoho.com/developer,Main discovery,Transform your ideas into solutions | Zoho Developer,3901,research\fetched_filtered_docs\400_Zoho_Cliq.txt
+Zoho CRM,https://zoho.com/developer,Main discovery,Transform your ideas into solutions | Zoho Developer,3901,research\fetched_filtered_docs\401_Zoho_CRM.txt
+Zoho CRM,https://www.zoho.com/developer,Main discovery,Transform your ideas into solutions | Zoho Developer,3901,research\fetched_filtered_docs\402_Zoho_CRM.txt
+DataForSEO,https://docs.dataforseo.com/v3/,Manual official sources,DataForSEO API v3 Documentation: SEO Data API Reference,13307,research\fetched_manual_sources\02_DataForSEO.txt
+Monday.com,https://developer.monday.com/api-reference,Manual official sources,monday.com Platform API,3355,research\fetched_manual_sources\03_Monday_com.txt
+Monday.com,https://developer.monday.com/api-reference/docs/authentication,Manual official sources,Authentication,7457,research\fetched_manual_sources\04_Monday_com.txt
+Grain,https://developers.grain.com/,Manual official sources,Overview â Grain Developers,1506,research\fetched_manual_sources\08_Grain.txt
+QuickBooks,https://developer.intuit.com/app/developer/qbo/docs/,Alternative official sources,Intuit Developer,62,research\fetched_alternative_sources\05_QuickBooks.txt
+QuickBooks,https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization/oauth-2.0,Alternative official sources,Intuit Developer,62,research\fetched_alternative_sources\06_QuickBooks.txt
+QuickBooks,https://developer.intuit.com/app/developer/qbo/docs/get-started/get-client-id-and-client-secret,Alternative official sources,Intuit Developer,62,research\fetched_alternative_sources\07_QuickBooks.txt

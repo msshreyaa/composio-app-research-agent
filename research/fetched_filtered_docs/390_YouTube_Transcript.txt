@@ -1,0 +1,5 @@
+APP: YouTube Transcript
+URL: https://www.transcriptapi.com/developers/docs
+TITLE: TranscriptAPI
+
+TranscriptAPI
